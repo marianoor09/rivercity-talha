@@ -1,0 +1,1732 @@
+2025-03-21 20:06:04 +0000  Initial pipeline context: <IDEDistributionProcessingPipelineContext: 0x2a47848f0; archive(resolved)="<IDEArchive: 0x600015e1b240>", distributionTask(resolved)="2", distributionDestination(resolved)="1", distributionMethod(resolved)="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team(resolved)="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	Chain (16, self inclusive):
+	<IDEDistributionProcessingPipelineContext: 0x2a47848f0; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionProcessingPipelineContext: 0x2a478ee50; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2b71fc720; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2a45bc630; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2a45aeeb0; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2a45b1630; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2a477db20; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2a47c2b30; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2a477d8f0; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600006f1ff40; teamID='33R6VMZWGL', teamName='Glenn Allen', teamType='Individual', username='unclenenn@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x2a477d6c0; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="(null)">
+	<IDEDistributionContext: 0x2a477d490; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="(null)">
+	<IDEDistributionContext: 0x2a477d060; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="(null)">
+	<IDEDistributionContext: 0x12ffdaa40; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="<IDEDistributionMethodiOSAdHoc: 0x60000b81d950>", team="(null)">
+	<IDEDistributionContext: 0x2b6662780; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0x16efd1690; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0x2b7871ad0; archive = "<IDEArchive: 0x600015e1b240>", distributionMethod="(null)", team="(null)">
+</IDEDistributionProcessingPipelineContext: 0x2a47848f0>
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionCreateDestRootStep
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionCopyItemStep
+2025-03-21 20:06:04 +0000  Running /usr/bin/ditto '-V' '/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app' '/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app'
+2025-03-21 20:06:04 +0000  >>> Copying /Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app 
+2025-03-21 20:06:04 +0000  copying file ./_CodeSignature/CodeResources ... 
+2025-03-21 20:06:04 +0000  30425 bytes for ./_CodeSignature/CodeResources
+2025-03-21 20:06:04 +0000  copying file ./Fontisto.ttf ... 
+2025-03-21 20:06:04 +0000  313528 bytes for ./Fontisto.ttf
+2025-03-21 20:06:04 +0000  copying file ./Octicons.ttf ... 
+2025-03-21 20:06:04 +0000  49404 bytes for ./Octicons.ttf
+2025-03-21 20:06:04 +0000  copying file ./Feather.ttf ... 
+2025-03-21 20:06:04 +0000  56228 bytes for ./Feather.ttf
+2025-03-21 20:06:04 +0000  copying file ./FontAwesome6_Regular.ttf ... 
+2025-03-21 20:06:04 +0000  67976 bytes for ./FontAwesome6_Regular.ttf
+2025-03-21 20:06:04 +0000  copying file ./Entypo.ttf ... 
+2025-03-21 20:06:04 +0000  66200 bytes for ./Entypo.ttf
+2025-03-21 20:06:04 +0000  copying file ./RNImagePickerPrivacyInfo.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:04 +0000  905 bytes for ./RNImagePickerPrivacyInfo.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:04 +0000  copying file ./RNImagePickerPrivacyInfo.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  795 bytes for ./RNImagePickerPrivacyInfo.bundle/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./FontAwesome5_Brands.ttf ... 
+2025-03-21 20:06:04 +0000  134040 bytes for ./FontAwesome5_Brands.ttf
+2025-03-21 20:06:04 +0000  copying file ./MaterialCommunityIcons.ttf ... 
+2025-03-21 20:06:04 +0000  1147844 bytes for ./MaterialCommunityIcons.ttf
+2025-03-21 20:06:04 +0000  copying file ./glog_privacy.bundle/Info.plist ... 
+770 bytes for ./glog_privacy.bundle/Info.plist
+copying file ./AntDesign.ttf ... 
+2025-03-21 20:06:04 +0000  70344 bytes for ./AntDesign.ttf
+2025-03-21 20:06:04 +0000  copying file ./RiverCityGutter ... 
+2025-03-21 20:06:04 +0000  8271024 bytes for ./RiverCityGutter
+2025-03-21 20:06:04 +0000  copying file ./Foundation.ttf ... 
+56976 bytes for ./Foundation.ttf
+copying file ./Ionicons.ttf ... 
+442604 bytes for ./Ionicons.ttf
+2025-03-21 20:06:04 +0000  copying file ./FontAwesome5_Solid.ttf ... 
+2025-03-21 20:06:04 +0000  202744 bytes for ./FontAwesome5_Solid.ttf
+2025-03-21 20:06:04 +0000  copying file ./FontAwesome5_Regular.ttf ... 
+2025-03-21 20:06:04 +0000  33736 bytes for ./FontAwesome5_Regular.ttf
+2025-03-21 20:06:04 +0000  copying file ./React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:04 +0000  552 bytes for ./React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:04 +0000  copying file ./React-cxxreact_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  793 bytes for ./React-cxxreact_privacy.bundle/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./FontAwesome.ttf ... 
+2025-03-21 20:06:04 +0000  165548 bytes for ./FontAwesome.ttf
+2025-03-21 20:06:04 +0000  copying file ./Zocial.ttf ... 
+2025-03-21 20:06:04 +0000  25788 bytes for ./Zocial.ttf
+2025-03-21 20:06:04 +0000  copying file ./RCT-Folly_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  787 bytes for ./RCT-Folly_privacy.bundle/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./EvilIcons.ttf ... 
+2025-03-21 20:06:04 +0000  13456 bytes for ./EvilIcons.ttf
+2025-03-21 20:06:04 +0000  copying file ./main.jsbundle ... 
+2025-03-21 20:06:04 +0000  5722410 bytes for ./main.jsbundle
+2025-03-21 20:06:04 +0000  copying file ./FontAwesome6_Solid.ttf ... 
+2025-03-21 20:06:04 +0000  423676 bytes for ./FontAwesome6_Solid.ttf
+copying file ./PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:04 +0000  501 bytes for ./PrivacyInfo.xcprivacy
+2025-03-21 20:06:04 +0000  copying file ./LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib ... 
+2025-03-21 20:06:04 +0000  3823 bytes for ./LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib
+2025-03-21 20:06:04 +0000  copying file ./LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib ... 
+2025-03-21 20:06:04 +0000  924 bytes for ./LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib
+2025-03-21 20:06:04 +0000  copying file ./LaunchScreen.storyboardc/Info.plist ... 
+2025-03-21 20:06:04 +0000  258 bytes for ./LaunchScreen.storyboardc/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./RNSVGFilters.bundle/RNSVGArithmeticFilter.iphoneos.metallib ... 
+2025-03-21 20:06:04 +0000  3993 bytes for ./RNSVGFilters.bundle/RNSVGArithmeticFilter.iphoneos.metallib
+2025-03-21 20:06:04 +0000  copying file ./RNSVGFilters.bundle/RNSVGCompositeXor.iphoneos.metallib ... 
+2025-03-21 20:06:04 +0000  3509 bytes for ./RNSVGFilters.bundle/RNSVGCompositeXor.iphoneos.metallib
+2025-03-21 20:06:04 +0000  copying file ./RNSVGFilters.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  772 bytes for ./RNSVGFilters.bundle/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./boost_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  773 bytes for ./boost_privacy.bundle/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./Frameworks/hermes.framework/_CodeSignature/CodeResources ... 
+2025-03-21 20:06:04 +0000  1798 bytes for ./Frameworks/hermes.framework/_CodeSignature/CodeResources
+2025-03-21 20:06:04 +0000  copying file ./Frameworks/hermes.framework/hermes ... 
+2025-03-21 20:06:04 +0000  4665104 bytes for ./Frameworks/hermes.framework/hermes
+2025-03-21 20:06:04 +0000  copying file ./Frameworks/hermes.framework/Info.plist ... 
+859 bytes for ./Frameworks/hermes.framework/Info.plist
+copying file ./SimpleLineIcons.ttf ... 
+2025-03-21 20:06:04 +0000  54056 bytes for ./SimpleLineIcons.ttf
+2025-03-21 20:06:04 +0000  copying file ./FontAwesome6_Brands.ttf ... 
+2025-03-21 20:06:04 +0000  209376 bytes for ./FontAwesome6_Brands.ttf
+2025-03-21 20:06:04 +0000  copying file ./embedded.mobileprovision ... 
+2025-03-21 20:06:04 +0000  12569 bytes for ./embedded.mobileprovision
+2025-03-21 20:06:04 +0000  copying file ./ReactNativeBlobUtilPrivacyInfo.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:04 +0000  753 bytes for ./ReactNativeBlobUtilPrivacyInfo.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:04 +0000  copying file ./ReactNativeBlobUtilPrivacyInfo.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  809 bytes for ./ReactNativeBlobUtilPrivacyInfo.bundle/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient.png ... 
+2025-03-21 20:06:04 +0000  895 bytes for ./assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient-rotated.png ... 
+2025-03-21 20:06:04 +0000  3363 bytes for ./assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient-rotated.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/color-wheel.png ... 
+2025-03-21 20:06:04 +0000  202076 bytes for ./assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/color-wheel.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@3x.png ... 
+2025-03-21 20:06:04 +0000  761 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@3x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@2x.png ... 
+2025-03-21 20:06:04 +0000  405 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@2x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@2x.png ... 
+2025-03-21 20:06:04 +0000  589 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@2x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@3x.png ... 
+2025-03-21 20:06:04 +0000  502 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@3x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon.png ... 
+2025-03-21 20:06:04 +0000  290 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@2x.png ... 
+2025-03-21 20:06:04 +0000  334 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@2x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@3x.png ... 
+2025-03-21 20:06:04 +0000  839 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@3x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon.png ... 
+2025-03-21 20:06:04 +0000  141 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon-mask.png ... 
+2025-03-21 20:06:04 +0000  653 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon-mask.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@2x.png ... 
+2025-03-21 20:06:04 +0000  201 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@2x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@3x.png ... 
+2025-03-21 20:06:04 +0000  266 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@3x.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon.png ... 
+2025-03-21 20:06:04 +0000  220 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon.png ... 
+2025-03-21 20:06:04 +0000  317 bytes for ./assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon.png
+2025-03-21 20:06:04 +0000  copying file ./assets/node_modules/react-native-paper/src/assets/back-chevron.png ... 
+2025-03-21 20:06:04 +0000  489 bytes for ./assets/node_modules/react-native-paper/src/assets/back-chevron.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/splashscreen.png ... 
+2025-03-21 20:06:04 +0000  149526 bytes for ./assets/src/assets/splashscreen.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/check.png ... 
+2025-03-21 20:06:04 +0000  3015 bytes for ./assets/src/assets/check.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/editing.png ... 
+2025-03-21 20:06:04 +0000  12522 bytes for ./assets/src/assets/editing.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Plus.png ... 
+2025-03-21 20:06:04 +0000  777 bytes for ./assets/src/assets/Plus.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Nonotification.png ... 
+2025-03-21 20:06:04 +0000  54704 bytes for ./assets/src/assets/Nonotification.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/attach_file2.png ... 
+2025-03-21 20:06:04 +0000  1242 bytes for ./assets/src/assets/attach_file2.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/dark_mode.png ... 
+2025-03-21 20:06:04 +0000  851 bytes for ./assets/src/assets/dark_mode.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/tick.png ... 
+2025-03-21 20:06:04 +0000  658 bytes for ./assets/src/assets/tick.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/detail2.png ... 
+2025-03-21 20:06:04 +0000  2067 bytes for ./assets/src/assets/detail2.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/time.png ... 
+2025-03-21 20:06:04 +0000  2139 bytes for ./assets/src/assets/time.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/setting2.png ... 
+2025-03-21 20:06:04 +0000  3124 bytes for ./assets/src/assets/setting2.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Settings.png ... 
+2025-03-21 20:06:04 +0000  1273 bytes for ./assets/src/assets/Settings.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/profilesetting.png ... 
+2025-03-21 20:06:04 +0000  191737 bytes for ./assets/src/assets/profilesetting.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/appointment.png ... 
+2025-03-21 20:06:04 +0000  20794 bytes for ./assets/src/assets/appointment.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/eye-closed.png ... 
+2025-03-21 20:06:04 +0000  2960 bytes for ./assets/src/assets/eye-closed.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/contactimg.png ... 
+2025-03-21 20:06:04 +0000  825 bytes for ./assets/src/assets/contactimg.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/arrow_back.png ... 
+2025-03-21 20:06:04 +0000  407 bytes for ./assets/src/assets/arrow_back.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/cancel.png ... 
+2025-03-21 20:06:04 +0000  2113 bytes for ./assets/src/assets/cancel.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Logout.png ... 
+2025-03-21 20:06:04 +0000  515 bytes for ./assets/src/assets/Logout.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/home.png ... 
+2025-03-21 20:06:04 +0000  1438 bytes for ./assets/src/assets/home.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/userIcon4.png ... 
+2025-03-21 20:06:04 +0000  4177 bytes for ./assets/src/assets/userIcon4.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/rightarrow.png ... 
+2025-03-21 20:06:04 +0000  275 bytes for ./assets/src/assets/rightarrow.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/eye-open.png ... 
+2025-03-21 20:06:04 +0000  1212 bytes for ./assets/src/assets/eye-open.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Checksquare.png ... 
+2025-03-21 20:06:04 +0000  1631 bytes for ./assets/src/assets/Checksquare.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/contact.png ... 
+2025-03-21 20:06:04 +0000  695 bytes for ./assets/src/assets/contact.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/search.png ... 
+2025-03-21 20:06:04 +0000  1077 bytes for ./assets/src/assets/search.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/menu.png ... 
+2025-03-21 20:06:04 +0000  352 bytes for ./assets/src/assets/menu.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/notifications.png ... 
+2025-03-21 20:06:04 +0000  792 bytes for ./assets/src/assets/notifications.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/uparrow.png ... 
+2025-03-21 20:06:04 +0000  449 bytes for ./assets/src/assets/uparrow.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Description.png ... 
+2025-03-21 20:06:04 +0000  222 bytes for ./assets/src/assets/Description.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Activity.png ... 
+2025-03-21 20:06:04 +0000  647 bytes for ./assets/src/assets/Activity.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Calendar.png ... 
+2025-03-21 20:06:04 +0000  934 bytes for ./assets/src/assets/Calendar.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/boardbox.png ... 
+2025-03-21 20:06:04 +0000  191792 bytes for ./assets/src/assets/boardbox.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/trash-2.png ... 
+2025-03-21 20:06:04 +0000  238 bytes for ./assets/src/assets/trash-2.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/icons-zoom-in.png ... 
+2025-03-21 20:06:04 +0000  795 bytes for ./assets/src/assets/icons-zoom-in.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/attach_file.png ... 
+2025-03-21 20:06:04 +0000  1791 bytes for ./assets/src/assets/attach_file.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/detail.png ... 
+2025-03-21 20:06:04 +0000  1493 bytes for ./assets/src/assets/detail.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/eyeoutline.png ... 
+2025-03-21 20:06:04 +0000  826 bytes for ./assets/src/assets/eyeoutline.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/uploadicon.png ... 
+2025-03-21 20:06:04 +0000  1360 bytes for ./assets/src/assets/uploadicon.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/home2.png ... 
+2025-03-21 20:06:04 +0000  2033 bytes for ./assets/src/assets/home2.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/appointment2.png ... 
+2025-03-21 20:06:04 +0000  19244 bytes for ./assets/src/assets/appointment2.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/settingIcon.png ... 
+2025-03-21 20:06:04 +0000  4861 bytes for ./assets/src/assets/settingIcon.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/Notification.png ... 
+2025-03-21 20:06:04 +0000  27722 bytes for ./assets/src/assets/Notification.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/formIcon.png ... 
+2025-03-21 20:06:04 +0000  246 bytes for ./assets/src/assets/formIcon.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/setting.png ... 
+2025-03-21 20:06:04 +0000  2483 bytes for ./assets/src/assets/setting.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/downarrow.png ... 
+2025-03-21 20:06:04 +0000  402 bytes for ./assets/src/assets/downarrow.png
+2025-03-21 20:06:04 +0000  copying file ./assets/src/assets/icons-zoom-out.png ... 
+2025-03-21 20:06:04 +0000  778 bytes for ./assets/src/assets/icons-zoom-out.png
+2025-03-21 20:06:04 +0000  copying file ./Info.plist ... 
+2025-03-21 20:06:04 +0000  1260 bytes for ./Info.plist
+2025-03-21 20:06:04 +0000  copying file ./RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:04 +0000  512 bytes for ./RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:04 +0000  copying file ./RNCAsyncStorage_resources.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  798 bytes for ./RNCAsyncStorage_resources.bundle/Info.plist
+2025-03-21 20:06:04 +0000  copying file ./PkgInfo ... 
+2025-03-21 20:06:04 +0000  8 bytes for ./PkgInfo
+2025-03-21 20:06:04 +0000  copying file ./MaterialIcons.ttf ... 
+2025-03-21 20:06:04 +0000  356840 bytes for ./MaterialIcons.ttf
+2025-03-21 20:06:04 +0000  copying file ./React-Core_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:04 +0000  768 bytes for ./React-Core_privacy.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:04 +0000  copying file ./React-Core_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:04 +0000  785 bytes for ./React-Core_privacy.bundle/Info.plist
+2025-03-21 20:06:04 +0000  /usr/bin/ditto exited with 0
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionEmbedProfileStep
+2025-03-21 20:06:04 +0000  Skipping profile for item: <IDEDistributionItem: 0x600019e7e8e0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x60000d51f500:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x600011b64b40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x60000cf00a80; name='Apple Development: Glenn Allen (42VHFM3F37)', hash='A6190D32A9AA5C193B97B82F73A307AA3E725613', serialNumber='56E546733519C38F9CD930DD03326B89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-03-21 19:11:04 +0000''>', entitlements='(null)', teamID='33R6VMZWGL', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x600011100000:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'>
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionInfoPlistStep
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionInfoPlistStep because it said so
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionInfoPlistStep because it said so
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionAppThinningPlistStep
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionAppThinningPlistStep because it said so
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionCompileBitcodeStep
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionCompileBitcodeStep because it said so
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionCodeSlimmingStep
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionCopyBCSymbolMapsStep
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionCopyBCSymbolMapsStep because it said so
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionCopyBCSymbolMapsStep because it said so
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionSymbolsStep
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionSymbolsStep because it said so
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionSymbolsStep because it said so
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionAppThinningStep
+2025-03-21 20:06:04 +0000  Skipping step: IDEDistributionAppThinningStep because it said so
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionArchThinningStep
+2025-03-21 20:06:04 +0000  Item /Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework doesn't have the entitlement com.apple.developer.web-browser-engine.host enabled, returning ["arm64e"]
+2025-03-21 20:06:04 +0000  Archs to thin for item /Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework are ["arm64e"]
+2025-03-21 20:06:04 +0000  Running /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo '/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework/hermes' '-verify_arch' 'arm64e'
+2025-03-21 20:06:04 +0000  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo exited with 1
+2025-03-21 20:06:04 +0000  Skipping architecture thinning for item "hermes" because arch "arm64e" wasn't found
+2025-03-21 20:06:04 +0000  Item /Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app doesn't have the entitlement com.apple.developer.web-browser-engine.host enabled, returning ["arm64e"]
+2025-03-21 20:06:04 +0000  Archs to thin for item /Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app are ["arm64e"]
+2025-03-21 20:06:04 +0000  Running /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo '/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/RiverCityGutter' '-verify_arch' 'arm64e'
+2025-03-21 20:06:04 +0000  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo exited with 1
+2025-03-21 20:06:04 +0000  Skipping architecture thinning for item "RiverCityGutter" because arch "arm64e" wasn't found
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionODRStep
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionStripXattrsStep
+2025-03-21 20:06:04 +0000  Skipping stripping extended attributes because the codesign step will strip them.
+2025-03-21 20:06:04 +0000  Skipping stripping extended attributes because the codesign step will strip them.
+2025-03-21 20:06:04 +0000  Processing step: IDEDistributionCodesignStep
+2025-03-21 20:06:04 +0000  Entitlements for <IDEDistributionItem: 0x600019e7e8e0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x60000d51f500:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x600011b64b40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x60000cf00a80; name='Apple Development: Glenn Allen (42VHFM3F37)', hash='A6190D32A9AA5C193B97B82F73A307AA3E725613', serialNumber='56E546733519C38F9CD930DD03326B89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-03-21 19:11:04 +0000''>', entitlements='(null)', teamID='33R6VMZWGL', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x600011100000:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'>: {
+}
+2025-03-21 20:06:04 +0000  Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2025-03-21 20:06:04 +0000  Entitlements for <IDEDistributionItem: 0x600019e7e8e0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x60000d51f500:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x600011b64b40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x60000cf00900; name='Apple Development: Glenn Allen (42VHFM3F37)', hash='A6190D32A9AA5C193B97B82F73A307AA3E725613', serialNumber='56E546733519C38F9CD930DD03326B89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-03-21 19:11:04 +0000''>', entitlements='(null)', teamID='33R6VMZWGL', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x600011100000:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'> are: {
+}
+2025-03-21 20:06:04 +0000  Writing entitlements for <IDEDistributionItem: 0x600019e7e8e0; bundleID='dev.hermesengine.iphoneos', path='<DVTFilePath:0x60000d51f500:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x600011b64b40; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x60000cf003c0; name='Apple Development: Glenn Allen (42VHFM3F37)', hash='A6190D32A9AA5C193B97B82F73A307AA3E725613', serialNumber='56E546733519C38F9CD930DD03326B89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-03-21 19:11:04 +0000''>', entitlements='(null)', teamID='33R6VMZWGL', identifier='dev.hermesengine.iphoneos', executablePath='<DVTFilePath:0x600011100000:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/Frameworks/hermes.framework/hermes'>', hardenedRuntime='0'>'> to: /var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/entitlements~~~yJKVAI
+2025-03-21 20:06:04 +0000  Sending request F88E60BB-8071-45BA-AF62-E3028968F2BD to <https://developerservices2.apple.com/services/QH65B2/listTeams.action?clientId=XABBG36SBA> for session <DVTServicesAccountBasedSession: 0x600019e5c9c0; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>.
+Method: POST
+
+Headers:
+{
+    Accept = "text/x-xml-plist";
+    "Accept-Encoding" = "gzip, deflate";
+    "Content-Length" = 368;
+    "Content-Type" = "text/x-xml-plist";
+    "User-Agent" = Xcode;
+    "X-Apple-App-Info" = "com.apple.gs.xcode.auth";
+    "X-Apple-GS-Token" = "AAAABLwIAAAAAGfdvAoRDWdzLnhjb2RlLmF1dGi9AFkTF0YfWbaYNUwByGZF2NRp0GYBtSKv7O1ko7LtlwPYNcP3HCd0TpzA72zvwLh+/h1nv31H/XfXFIIgFUVLl8gu/f2Dbv7ImaSLAQihwVwvx0BbB3tcWMOPGi08+/pqKigTBH070EPwOyJxuxAT1gecud8J";
+    "X-Apple-I-Identity-Id" = "000023-10-39f2d643-fc06-4a5d-a2b8-dc16c2e74d3f";
+    "X-MMe-Client-Info" = "<Mac15,12> <macOS;14.3;23D2057> <com.apple.AuthKit/1 (com.apple.dt.Xcode/22622)>";
+    "X-Mme-Device-Id" = "B46DCBE2-7F2A-5769-BAAA-FA5914B74F4A";
+    "X-Xcode-Version" = "15.4 (15F31d)";
+}
+
+Payload:
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>clientId</key>
+	<string>XABBG36SBA</string>
+	<key>protocolVersion</key>
+	<string>QH65B2</string>
+	<key>requestId</key>
+	<string>F88E60BB-8071-45BA-AF62-E3028968F2BD</string>
+</dict>
+</plist>
+2025-03-21 20:06:04 +0000  Received response for F88E60BB-8071-45BA-AF62-E3028968F2BD @ <https://developerservices2.apple.com/services/QH65B2/listTeams.action?clientId=XABBG36SBA>. Code = 0
+2025-03-21 20:06:04 +0000  Response payload: {
+    creationTimestamp = "2025-03-21T20:06:04Z";
+    protocolVersion = QH65B2;
+    requestId = "F88E60BB-8071-45BA-AF62-E3028968F2BD";
+    requestUrl = "https://developerservices2.apple.com:443/services/QH65B2/listTeams.action?clientId=XABBG36SBA";
+    responseId = "3869ef15-3197-409b-9687-2933f0240d52";
+    resultCode = 0;
+    teams =     (
+                {
+            currentTeamMember =             {
+                developerStatus = active;
+                email = "unclenenn@gmail.com";
+                firstName = Glenn;
+                lastName = Allen;
+                personId = 8446991097;
+                privileges =                 {
+                };
+                roles =                 (
+                    "XCODE_FREE_USER",
+                    AGENT,
+                    "TEAM_ADMIN",
+                    "MAC_PROGRAM_TEAM_ADMIN"
+                );
+                teamMemberId = 42VHFM3F37;
+            };
+            dateCreated = "2025-01-28 21:12:27 +0000";
+            extendedTeamAttributes =             {
+            };
+            memberships =             (
+                                {
+                    dateStart = "2025-03-21 19:20:45 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = K877HKURNF;
+                    membershipProductId = fp22;
+                    name = "Xcode Free Provisioning Program";
+                    platform = ios;
+                    status = activeNeverExpire;
+                },
+                                {
+                    dateExpire = "2026-01-28 23:59:00 +0000";
+                    dateStart = "2025-01-28 21:12:00 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = BS8BP5GUA9;
+                    membershipProductId = ad19;
+                    name = "Apple Developer Program";
+                    platform = ios;
+                    status = active;
+                },
+                                {
+                    dateExpire = "2026-01-28 23:59:00 +0000";
+                    dateStart = "2025-01-28 21:12:00 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = BS8BP5GUA9;
+                    membershipProductId = ad19;
+                    name = "Apple Developer Program";
+                    platform = mac;
+                    status = active;
+                },
+                                {
+                    dateExpire = "2026-01-28 23:59:00 +0000";
+                    dateStart = "2025-01-28 21:12:00 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = BS8BP5GUA9;
+                    membershipProductId = ad19;
+                    name = "Apple Developer Program";
+                    platform = safari;
+                    status = active;
+                }
+            );
+            name = "Glenn Allen";
+            status = active;
+            teamAgent =             {
+                developerStatus = active;
+                email = "unclenenn@gmail.com";
+                firstName = Glenn;
+                lastName = Allen;
+                personId = 8446991097;
+                teamMemberId = 42VHFM3F37;
+            };
+            teamId = 33R6VMZWGL;
+            teamProvisioningSettings =             {
+                canDeveloperRoleAddAppIds = 1;
+                canDeveloperRoleRegisterDevices = 1;
+                canDeveloperRoleUpdateAppIds = 1;
+            };
+            type = Individual;
+            xcodeFreeOnly = 0;
+        }
+    );
+    userLocale = "en_US";
+}
+
+2025-03-21 20:06:04 +0000  invoking codesign: <NSConcreteTask: 0x60000d9fd220; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    "-",
+    "--signature-size",
+    16000,
+    "--entitlements",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/entitlements~~~yJKVAI",
+    "--requirements",
+    "=designated => anchor apple generic and identifier \"dev.hermesengine.iphoneos\" and certificate leaf[subject.CN] = \"Apple Distribution: Glenn Allen (33R6VMZWGL)\" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */",
+    "--preserve-metadata=identifier,flags,runtime",
+    "--omit-adhoc-flag",
+    "--team-identifier",
+    33R6VMZWGL,
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework"
+)'>
+2025-03-21 20:06:04 +0000  codesign output: /var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework: replacing existing signature
+/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework: signed bundle with Mach-O thin (arm64) [dev.hermesengine.iphoneos]
+2025-03-21 20:06:04 +0000  Remote code signing '/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework' with signature slices '[<DVTCodeSignatureSlice: 0x60000aab0bd0; architecture='arm64', cmsDigest='<DVTCodeSignatureHash: 0x60000bfac9e0; digestAlgorithmDescription='sha256', cdHashHexEncoded='22c1b4d8ce0befd29524e28238d145f86c8b18cb7d729fc3985c480171b7a255'>', codeSignatureHashes='{(
+    <DVTCodeSignatureHash: 0x60000bfadf00; digestAlgorithmDescription='sha256', cdHashHexEncoded='22c1b4d8ce0befd29524e28238d145f86c8b18cb7d729fc3985c480171b7a255'>
+)}', cmsHexEncoded=''>]' and configuration 'RemoteSigningToolConfiguration(path: <DVTFilePath:0x60000d638500:'/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework'>, signingCertificate: <DVTSigningCertificate: 0x600008fcd980; name='Apple Distribution: Glenn Allen (33R6VMZWGL)', hash='D6A8D182A718952DB8ED1A762D2699916A42C12D', serialNumber='2F8564798D5553D2AEC28328E13E058F', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-03-21 19:56:01 +0000''>, session: <DVTServicesAccountBasedSession: 0x600019e5c9c0; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>, team: <DVTPortalTeam: 0x6000066c6a00; name='Glenn Allen', teamID='33R6VMZWGL', type='Individual', memberships='(
+    "<DVTPortalMembership: 0x60000aec9980; programs='{(\n    <DVTPortalProgram: 0x600001d2f110; <DVTPortalProgram: 0x600001d2f110; identifier='Xcode.Portal.Program.iOS'>>\n)}'>",
+    "<DVTPortalMembership: 0x60000aec8600; programs='{(\n    <DVTPortalProgram: 0x600001d2ee90; <DVTPortalProgram: 0x600001d2ee90; identifier='Xcode.Portal.Program.Mac'>>\n)}'>"
+)'>, codeResourcesDictionary: [AnyHashable("files2"): {
+}, AnyHashable("rules"): {
+    "^.*" = 1;
+    "^.*\\.lproj/" =     {
+        optional = 1;
+        weight = 1000;
+    };
+    "^.*\\.lproj/locversion.plist$" =     {
+        omit = 1;
+        weight = 1100;
+    };
+    "^Base\\.lproj/" =     {
+        weight = 1010;
+    };
+    "^version.plist$" = 1;
+}, AnyHashable("rules2"): {
+    ".*\\.dSYM($|/)" =     {
+        weight = 11;
+    };
+    "^(.*/)?\\.DS_Store$" =     {
+        omit = 1;
+        weight = 2000;
+    };
+    "^.*" = 1;
+    "^.*\\.lproj/" =     {
+        optional = 1;
+        weight = 1000;
+    };
+    "^.*\\.lproj/locversion.plist$" =     {
+        omit = 1;
+        weight = 1100;
+    };
+    "^Base\\.lproj/" =     {
+        weight = 1010;
+    };
+    "^Info\\.plist$" =     {
+        omit = 1;
+        weight = 20;
+    };
+    "^PkgInfo$" =     {
+        omit = 1;
+        weight = 20;
+    };
+    "^embedded\\.provisionprofile$" =     {
+        weight = 20;
+    };
+    "^version\\.plist$" =     {
+        weight = 20;
+    };
+}, AnyHashable("files"): {
+    "Info.plist" = {length = 20, bytes = 0x9349ed9a5d4827eb0f0463af3728c7fe7b1875e5};
+}], enableSignatureValidation: true)'
+2025-03-21 20:06:04 +0000  Sending request 3D422C6B-C3A4-4FEA-BFCE-1620C7ED6194 to <https://developerservices2.apple.com/services/v1/certificates> for session <DVTServicesAccountBasedSession: 0x600019e5c9c0; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>.
+Method: POST
+
+Headers:
+{
+    Accept = "application/vnd.api+json";
+    "Accept-Encoding" = "gzip, deflate";
+    "Content-Length" = 104;
+    "Content-Type" = "application/vnd.api+json";
+    DSESSIONID = jmtoempcusjcn4up4776rgg0po84k6h8p6ahoko5i8alcgm5s66;
+    "User-Agent" = Xcode;
+    "X-Apple-App-Info" = "com.apple.gs.xcode.auth";
+    "X-Apple-GS-Token" = "AAAABLwIAAAAAGfdvAoRDWdzLnhjb2RlLmF1dGi9AFkTF0YfWbaYNUwByGZF2NRp0GYBtSKv7O1ko7LtlwPYNcP3HCd0TpzA72zvwLh+/h1nv31H/XfXFIIgFUVLl8gu/f2Dbv7ImaSLAQihwVwvx0BbB3tcWMOPGi08+/pqKigTBH070EPwOyJxuxAT1gecud8J";
+    "X-Apple-I-Identity-Id" = "000023-10-39f2d643-fc06-4a5d-a2b8-dc16c2e74d3f";
+    "X-HTTP-Method-Override" = GET;
+    "X-MMe-Client-Info" = "<Mac15,12> <macOS;14.3;23D2057> <com.apple.AuthKit/1 (com.apple.dt.Xcode/22622)>";
+    "X-Mme-Device-Id" = "B46DCBE2-7F2A-5769-BAAA-FA5914B74F4A";
+    "X-Xcode-Version" = "15.4 (15F31d)";
+}
+
+Payload:
+{"urlEncodedQueryParams":"teamId=33R6VMZWGL&filter%5BcertificateType%5D=DISTRIBUTION_MANAGED&limit=200"}
+2025-03-21 20:06:05 +0000  Received response for 3D422C6B-C3A4-4FEA-BFCE-1620C7ED6194 @ <https://developerservices2.apple.com/services/v1/certificates>. Code = 0
+2025-03-21 20:06:05 +0000  Response payload: {
+  "data" : [ {
+    "type" : "certificates",
+    "id" : "D8B3A33Z3C",
+    "attributes" : {
+      "requesterEmail" : "unclenenn@gmail.com",
+      "serialNumber" : "2F8564798D5553D2AEC28328E13E058F",
+      "certificateContent" : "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",
+      "displayName" : "Glenn Allen",
+      "requesterLastName" : "Allen",
+      "csrContent" : null,
+      "machineName" : null,
+      "platform" : null,
+      "requesterFirstName" : "Glenn",
+      "machineId" : null,
+      "name" : "Apple Distribution: Glenn Allen",
+      "responseId" : "ff0c7df1-d4cd-4e18-a1dd-a9af8dc6ead1",
+      "expirationDate" : "2026-03-21T19:56:00.000+00:00",
+      "certificateType" : "DISTRIBUTION_MANAGED"
+    },
+    "links" : {
+      "self" : "https://developerservices2.apple.com:443/services/v1/certificates/D8B3A33Z3C"
+    }
+  } ],
+  "links" : {
+    "self" : "https://developerservices2.apple.com:443/services/v1/certificates?filter%5BcertificateType%5D=DISTRIBUTION_MANAGED&limit=200"
+  },
+  "meta" : {
+    "paging" : {
+      "total" : 1,
+      "limit" : 200
+    }
+  }
+}
+
+2025-03-21 20:06:05 +0000  Sending request F7F50879-7D71-4FB7-A93A-FB18C0651FE0 to <https://developerservices3.apple.com/services/v1/batch> for session <DVTServicesAccountBasedSession: 0x600019e5c9c0; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>.
+Method: POST
+
+Headers:
+{
+    Accept = "application/vnd.api+json";
+    "Accept-Encoding" = "gzip, deflate";
+    "Content-Length" = 429;
+    "Content-Type" = "application/vnd.api+json";
+    DSESSIONID = jmtoempcusjcn4up4776rgg0po84k6h8p6ahoko5i8alcgm5s66;
+    "User-Agent" = Xcode;
+    "X-Apple-App-Info" = "com.apple.gs.xcode.auth";
+    "X-Apple-GS-Token" = "AAAABLwIAAAAAGfdvAoRDWdzLnhjb2RlLmF1dGi9AFkTF0YfWbaYNUwByGZF2NRp0GYBtSKv7O1ko7LtlwPYNcP3HCd0TpzA72zvwLh+/h1nv31H/XfXFIIgFUVLl8gu/f2Dbv7ImaSLAQihwVwvx0BbB3tcWMOPGi08+/pqKigTBH070EPwOyJxuxAT1gecud8J";
+    "X-Apple-I-Identity-Id" = "000023-10-39f2d643-fc06-4a5d-a2b8-dc16c2e74d3f";
+    "X-MMe-Client-Info" = "<Mac15,12> <macOS;14.3;23D2057> <com.apple.AuthKit/1 (com.apple.dt.Xcode/22622)>";
+    "X-Mme-Device-Id" = "B46DCBE2-7F2A-5769-BAAA-FA5914B74F4A";
+    "X-Xcode-Version" = "15.4 (15F31d)";
+}
+
+Payload:
+{"data":{"type":"batch","attributes":{"resourceVersion":"1","resourceList":[{"data":{"type":"codeSignatures","attributes":{"cdHashSha256":"22C1B4D8CE0BEFD29524E28238D145F86C8B18CB7D729FC3985C480171B7A255","name":"0","teamId":"33R6VMZWGL","digestHash":"22C1B4D8CE0BEFD29524E28238D145F86C8B18CB7D729FC3985C480171B7A255"},"relationships":{"certificate":{"data":{"type":"certificates","id":"D8B3A33Z3C"}}}}}],"teamId":"33R6VMZWGL"}}}
+2025-03-21 20:06:07 +0000  Received response for F7F50879-7D71-4FB7-A93A-FB18C0651FE0 @ <https://developerservices3.apple.com/services/v1/batch>. Code = 0
+2025-03-21 20:06:07 +0000  Response payload: {
+  "data" : {
+    "type" : "batch",
+    "id" : "7cc3e9d7-f516-4992-b48f-960c020f3abc",
+    "attributes" : {
+      "responseId" : "7cc3e9d7-f516-4992-b48f-960c020f3abc",
+      "resourceList" : [ {
+        "type" : "codeSignatures",
+        "id" : "1e6d9cd9-ac5f-44ce-b88f-cdd73b233d44",
+        "attributes" : {
+          "digestHash" : "22C1B4D8CE0BEFD29524E28238D145F86C8B18CB7D729FC3985C480171B7A255",
+          "cdHashSha256" : "22C1B4D8CE0BEFD29524E28238D145F86C8B18CB7D729FC3985C480171B7A255",
+          "signature" : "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",
+          "name" : "0",
+          "responseId" : "7cc3e9d7-f516-4992-b48f-960c020f3abc",
+          "cmsSignature" : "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",
+          "timestamp" : false
+        },
+        "relationships" : {
+          "bundleId" : {
+            "data" : null,
+            "links" : {
+              "self" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/1e6d9cd9-ac5f-44ce-b88f-cdd73b233d44/relationships/bundleId"
+              },
+              "related" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/1e6d9cd9-ac5f-44ce-b88f-cdd73b233d44/bundleId"
+              }
+            }
+          },
+          "certificate" : {
+            "data" : {
+              "type" : "certificates",
+              "id" : "D8B3A33Z3C"
+            },
+            "links" : {
+              "self" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/1e6d9cd9-ac5f-44ce-b88f-cdd73b233d44/relationships/certificate"
+              },
+              "related" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/1e6d9cd9-ac5f-44ce-b88f-cdd73b233d44/certificate"
+              }
+            }
+          }
+        },
+        "links" : {
+          "self" : {
+            "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/1e6d9cd9-ac5f-44ce-b88f-cdd73b233d44"
+          }
+        }
+      } ],
+      "resourceVersion" : "1"
+    },
+    "links" : {
+      "self" : "https://developerservices3.apple.com:443/services/v1/batch/7cc3e9d7-f516-4992-b48f-960c020f3abc"
+    }
+  },
+  "links" : {
+    "self" : "https://developerservices3.apple.com:443/services/v1/batch"
+  }
+}
+
+2025-03-21 20:06:07 +0000  Remote signature for /var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework (arch: arm64) is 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
+2025-03-21 20:06:07 +0000  invoking codesign: <NSConcreteTask: 0x60000d9f84b0; launchPath='/usr/bin/codesign', arguments='(
+    "-e",
+    "--edit-cms",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/cms~~~gbiNhd",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework"
+)'>
+2025-03-21 20:06:07 +0000  codesign output: 
+2025-03-21 20:06:07 +0000  Entitlements for <IDEDistributionItem: 0x600019e133c0; bundleID='org.reactjs.native.example.RiverCityGutter', path='<DVTFilePath:0x60000d463800:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x600011b654a0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x60000cf00a80; name='Apple Development: Glenn Allen (42VHFM3F37)', hash='A6190D32A9AA5C193B97B82F73A307AA3E725613', serialNumber='56E546733519C38F9CD930DD03326B89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-03-21 19:11:04 +0000''>', entitlements='{
+    "application-identifier" = "33R6VMZWGL.org.reactjs.native.example.RiverCityGutter";
+    "com.apple.developer.team-identifier" = 33R6VMZWGL;
+    "get-task-allow" = 1;
+}', teamID='33R6VMZWGL', identifier='org.reactjs.native.example.RiverCityGutter', executablePath='<DVTFilePath:0x60000d486c00:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/RiverCityGutter'>', hardenedRuntime='0'>'>: {
+    "application-identifier" = "33R6VMZWGL.org.reactjs.native.example.RiverCityGutter";
+    "com.apple.developer.team-identifier" = 33R6VMZWGL;
+    "get-task-allow" = 0;
+}
+2025-03-21 20:06:07 +0000  Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2025-03-21 20:06:07 +0000  Entitlements for <IDEDistributionItem: 0x600019e133c0; bundleID='org.reactjs.native.example.RiverCityGutter', path='<DVTFilePath:0x60000d463800:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x600011b654a0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x600008fc8480; name='Apple Development: Glenn Allen (42VHFM3F37)', hash='A6190D32A9AA5C193B97B82F73A307AA3E725613', serialNumber='56E546733519C38F9CD930DD03326B89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-03-21 19:11:04 +0000''>', entitlements='{
+    "application-identifier" = "33R6VMZWGL.org.reactjs.native.example.RiverCityGutter";
+    "com.apple.developer.team-identifier" = 33R6VMZWGL;
+    "get-task-allow" = 1;
+}', teamID='33R6VMZWGL', identifier='org.reactjs.native.example.RiverCityGutter', executablePath='<DVTFilePath:0x60000d486c00:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/RiverCityGutter'>', hardenedRuntime='0'>'> are: {
+    "application-identifier" = "33R6VMZWGL.org.reactjs.native.example.RiverCityGutter";
+    "com.apple.developer.team-identifier" = 33R6VMZWGL;
+    "get-task-allow" = 0;
+}
+2025-03-21 20:06:07 +0000  Writing entitlements for <IDEDistributionItem: 0x600019e133c0; bundleID='org.reactjs.native.example.RiverCityGutter', path='<DVTFilePath:0x60000d463800:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x600011b654a0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x600008fc8600; name='Apple Development: Glenn Allen (42VHFM3F37)', hash='A6190D32A9AA5C193B97B82F73A307AA3E725613', serialNumber='56E546733519C38F9CD930DD03326B89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-03-21 19:11:04 +0000''>', entitlements='{
+    "application-identifier" = "33R6VMZWGL.org.reactjs.native.example.RiverCityGutter";
+    "com.apple.developer.team-identifier" = 33R6VMZWGL;
+    "get-task-allow" = 1;
+}', teamID='33R6VMZWGL', identifier='org.reactjs.native.example.RiverCityGutter', executablePath='<DVTFilePath:0x60000d486c00:'/Users/marianoor/Library/Developer/Xcode/Archives/2025-03-22/RiverCityGutter 22-03-2025, 1.05 AM.xcarchive/Products/Applications/RiverCityGutter.app/RiverCityGutter'>', hardenedRuntime='0'>'> to: /var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/entitlements~~~MdZAOM
+2025-03-21 20:06:07 +0000  Sending request 7957CC92-8491-4373-94B2-9C5BEF206231 to <https://developerservices2.apple.com/services/QH65B2/listTeams.action?clientId=XABBG36SBA> for session <DVTServicesAccountBasedSession: 0x600019e63d20; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>.
+Method: POST
+
+Headers:
+{
+    Accept = "text/x-xml-plist";
+    "Accept-Encoding" = "gzip, deflate";
+    "Content-Length" = 368;
+    "Content-Type" = "text/x-xml-plist";
+    "User-Agent" = Xcode;
+    "X-Apple-App-Info" = "com.apple.gs.xcode.auth";
+    "X-Apple-GS-Token" = "AAAABLwIAAAAAGfdvAoRDWdzLnhjb2RlLmF1dGi9AFkTF0YfWbaYNUwByGZF2NRp0GYBtSKv7O1ko7LtlwPYNcP3HCd0TpzA72zvwLh+/h1nv31H/XfXFIIgFUVLl8gu/f2Dbv7ImaSLAQihwVwvx0BbB3tcWMOPGi08+/pqKigTBH070EPwOyJxuxAT1gecud8J";
+    "X-Apple-I-Identity-Id" = "000023-10-39f2d643-fc06-4a5d-a2b8-dc16c2e74d3f";
+    "X-MMe-Client-Info" = "<Mac15,12> <macOS;14.3;23D2057> <com.apple.AuthKit/1 (com.apple.dt.Xcode/22622)>";
+    "X-Mme-Device-Id" = "B46DCBE2-7F2A-5769-BAAA-FA5914B74F4A";
+    "X-Xcode-Version" = "15.4 (15F31d)";
+}
+
+Payload:
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>clientId</key>
+	<string>XABBG36SBA</string>
+	<key>protocolVersion</key>
+	<string>QH65B2</string>
+	<key>requestId</key>
+	<string>7957CC92-8491-4373-94B2-9C5BEF206231</string>
+</dict>
+</plist>
+2025-03-21 20:06:07 +0000  Received response for 7957CC92-8491-4373-94B2-9C5BEF206231 @ <https://developerservices2.apple.com/services/QH65B2/listTeams.action?clientId=XABBG36SBA>. Code = 0
+2025-03-21 20:06:07 +0000  Response payload: {
+    creationTimestamp = "2025-03-21T20:06:07Z";
+    protocolVersion = QH65B2;
+    requestId = "7957CC92-8491-4373-94B2-9C5BEF206231";
+    requestUrl = "https://developerservices2.apple.com:443/services/QH65B2/listTeams.action?clientId=XABBG36SBA";
+    responseId = "3137b51d-21cf-45f9-bc2d-51d401c2ce76";
+    resultCode = 0;
+    teams =     (
+                {
+            currentTeamMember =             {
+                developerStatus = active;
+                email = "unclenenn@gmail.com";
+                firstName = Glenn;
+                lastName = Allen;
+                personId = 8446991097;
+                privileges =                 {
+                };
+                roles =                 (
+                    "XCODE_FREE_USER",
+                    AGENT,
+                    "TEAM_ADMIN",
+                    "MAC_PROGRAM_TEAM_ADMIN"
+                );
+                teamMemberId = 42VHFM3F37;
+            };
+            dateCreated = "2025-01-28 21:12:27 +0000";
+            extendedTeamAttributes =             {
+            };
+            memberships =             (
+                                {
+                    dateStart = "2025-03-21 19:20:45 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = K877HKURNF;
+                    membershipProductId = fp22;
+                    name = "Xcode Free Provisioning Program";
+                    platform = ios;
+                    status = activeNeverExpire;
+                },
+                                {
+                    dateExpire = "2026-01-28 23:59:00 +0000";
+                    dateStart = "2025-01-28 21:12:00 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = BS8BP5GUA9;
+                    membershipProductId = ad19;
+                    name = "Apple Developer Program";
+                    platform = ios;
+                    status = active;
+                },
+                                {
+                    dateExpire = "2026-01-28 23:59:00 +0000";
+                    dateStart = "2025-01-28 21:12:00 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = BS8BP5GUA9;
+                    membershipProductId = ad19;
+                    name = "Apple Developer Program";
+                    platform = mac;
+                    status = active;
+                },
+                                {
+                    dateExpire = "2026-01-28 23:59:00 +0000";
+                    dateStart = "2025-01-28 21:12:00 +0000";
+                    deleteDevicesOnExpiry = 0;
+                    inIosDeviceResetWindow = 0;
+                    inRenewalWindow = 0;
+                    membershipId = BS8BP5GUA9;
+                    membershipProductId = ad19;
+                    name = "Apple Developer Program";
+                    platform = safari;
+                    status = active;
+                }
+            );
+            name = "Glenn Allen";
+            status = active;
+            teamAgent =             {
+                developerStatus = active;
+                email = "unclenenn@gmail.com";
+                firstName = Glenn;
+                lastName = Allen;
+                personId = 8446991097;
+                teamMemberId = 42VHFM3F37;
+            };
+            teamId = 33R6VMZWGL;
+            teamProvisioningSettings =             {
+                canDeveloperRoleAddAppIds = 1;
+                canDeveloperRoleRegisterDevices = 1;
+                canDeveloperRoleUpdateAppIds = 1;
+            };
+            type = Individual;
+            xcodeFreeOnly = 0;
+        }
+    );
+    userLocale = "en_US";
+}
+
+2025-03-21 20:06:07 +0000  invoking codesign: <NSConcreteTask: 0x60000d9f92c0; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    "-",
+    "--signature-size",
+    16000,
+    "--entitlements",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/entitlements~~~MdZAOM",
+    "--requirements",
+    "=designated => anchor apple generic and identifier \"org.reactjs.native.example.RiverCityGutter\" and certificate leaf[subject.CN] = \"Apple Distribution: Glenn Allen (33R6VMZWGL)\" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */",
+    "--preserve-metadata=identifier,flags,runtime",
+    "--omit-adhoc-flag",
+    "--team-identifier",
+    33R6VMZWGL,
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app"
+)'>
+2025-03-21 20:06:07 +0000  codesign output: /var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app: replacing existing signature
+/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app: signed app bundle with Mach-O thin (arm64) [org.reactjs.native.example.RiverCityGutter]
+2025-03-21 20:06:07 +0000  Remote code signing '/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app' with signature slices '[<DVTCodeSignatureSlice: 0x60000aeed0e0; architecture='arm64', cmsDigest='<DVTCodeSignatureHash: 0x60000b0584e0; digestAlgorithmDescription='sha256', cdHashHexEncoded='75743024e03ccb53cbd72191aca7582b8035ebc74327f9e116e17a2aca90cbae'>', codeSignatureHashes='{(
+    <DVTCodeSignatureHash: 0x60000b0587a0; digestAlgorithmDescription='sha256', cdHashHexEncoded='75743024e03ccb53cbd72191aca7582b8035ebc74327f9e116e17a2aca90cbae'>
+)}', cmsHexEncoded=''>]' and configuration 'RemoteSigningToolConfiguration(path: <DVTFilePath:0x6000114f4080:'/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app'>, signingCertificate: <DVTSigningCertificate: 0x600008ffa400; name='Apple Distribution: Glenn Allen (33R6VMZWGL)', hash='D6A8D182A718952DB8ED1A762D2699916A42C12D', serialNumber='2F8564798D5553D2AEC28328E13E058F', certificateKinds='(
+    "1.2.840.113635.100.6.1.7",
+    "1.2.840.113635.100.6.1.4"
+), issueDate='2025-03-21 19:56:01 +0000''>, session: <DVTServicesAccountBasedSession: 0x600019e63d20; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>, team: <DVTPortalTeam: 0x60000618df40; name='Glenn Allen', teamID='33R6VMZWGL', type='Individual', memberships='(
+    "<DVTPortalMembership: 0x60000f700180; programs='{(\n    <DVTPortalProgram: 0x600001d2f110; <DVTPortalProgram: 0x600001d2f110; identifier='Xcode.Portal.Program.iOS'>>\n)}'>",
+    "<DVTPortalMembership: 0x60000f7001e0; programs='{(\n    <DVTPortalProgram: 0x600001d2ee90; <DVTPortalProgram: 0x600001d2ee90; identifier='Xcode.Portal.Program.Mac'>>\n)}'>"
+)'>, codeResourcesDictionary: [AnyHashable("rules2"): {
+    ".*\\.dSYM($|/)" =     {
+        weight = 11;
+    };
+    "^(.*/)?\\.DS_Store$" =     {
+        omit = 1;
+        weight = 2000;
+    };
+    "^.*" = 1;
+    "^.*\\.lproj/" =     {
+        optional = 1;
+        weight = 1000;
+    };
+    "^.*\\.lproj/locversion.plist$" =     {
+        omit = 1;
+        weight = 1100;
+    };
+    "^Base\\.lproj/" =     {
+        weight = 1010;
+    };
+    "^Info\\.plist$" =     {
+        omit = 1;
+        weight = 20;
+    };
+    "^PkgInfo$" =     {
+        omit = 1;
+        weight = 20;
+    };
+    "^embedded\\.provisionprofile$" =     {
+        weight = 20;
+    };
+    "^version\\.plist$" =     {
+        weight = 20;
+    };
+}, AnyHashable("files2"): {
+    "AntDesign.ttf" =     {
+        hash2 = {length = 32, bytes = 0x7955ca14 127b3041 2c114eb1 3cfd702b ... 695d73ca a824cde1 };
+    };
+    "Entypo.ttf" =     {
+        hash2 = {length = 32, bytes = 0x16f92298 587bab2b 469bc13c 0dfc6d5d ... 3ad16bc0 23bf717d };
+    };
+    "EvilIcons.ttf" =     {
+        hash2 = {length = 32, bytes = 0xa5caeb4d 395c5e32 f1d5a30a cb382aeb ... 9907f221 5e4e3e26 };
+    };
+    "Feather.ttf" =     {
+        hash2 = {length = 32, bytes = 0x57599360 fc9b80bc e473b364 f7f255b5 ... 18cb0e0f 838462b4 };
+    };
+    "FontAwesome.ttf" =     {
+        hash2 = {length = 32, bytes = 0xaa58f33f 239a0fb0 2f5c7a6c 45c043d7 ... 94ecd6d4 edc0d6a8 };
+    };
+    "FontAwesome5_Brands.ttf" =     {
+        hash2 = {length = 32, bytes = 0x06f4d009 23ea2469 7df5df0b 92984175 ... 531bb401 e393ec42 };
+    };
+    "FontAwesome5_Regular.ttf" =     {
+        hash2 = {length = 32, bytes = 0xc651b8a6 7d319320 6f622c3c 3b0fbca4 ... 52c1e2a2 e84c9b31 };
+    };
+    "FontAwesome5_Solid.ttf" =     {
+        hash2 = {length = 32, bytes = 0x3d06af1f 31cd83ac e7a265a0 14b8fb5d ... 5555190e 627e03c2 };
+    };
+    "FontAwesome6_Brands.ttf" =     {
+        hash2 = {length = 32, bytes = 0xbc844b5b 02d3f3ad abb514de 4e0c0208 ... 6287fa44 6acee859 };
+    };
+    "FontAwesome6_Regular.ttf" =     {
+        hash2 = {length = 32, bytes = 0x64f9fb62 3681f112 261e9a2f 97826782 ... 57d1e4db 95ba6cfd };
+    };
+    "FontAwesome6_Solid.ttf" =     {
+        hash2 = {length = 32, bytes = 0x31f099c1 3f6e4ba0 5f1b471b f170cb54 ... 2de3ca5c f29e6a1a };
+    };
+    "Fontisto.ttf" =     {
+        hash2 = {length = 32, bytes = 0x94dab9f1 d5b13ea0 769d124a 2da0d024 ... c0446a77 158100c0 };
+    };
+    "Foundation.ttf" =     {
+        hash2 = {length = 32, bytes = 0x7e1dd03d d4ce90b6 58052554 cd7459df ... a4c6d56a 5f8933e6 };
+    };
+    "Frameworks/hermes.framework/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0xc7871b4e 57a3c5c2 f5ff5284 65eb506b ... 3eb3cfa7 db8a0ab9 };
+    };
+    "Frameworks/hermes.framework/_CodeSignature/CodeResources" =     {
+        hash2 = {length = 32, bytes = 0x476838b3 f09cf3bc 75433c1f 0dcdcacf ... 8f0aa312 2f05659d };
+    };
+    "Frameworks/hermes.framework/hermes" =     {
+        hash2 = {length = 32, bytes = 0xbda3d311 35e411d5 7b43dc96 a8feec2b ... 434e1544 6b919534 };
+    };
+    "Ionicons.ttf" =     {
+        hash2 = {length = 32, bytes = 0x9c7fb907 1a6c2858 2c6b8446 8cbff2c7 ... 48a15993 8d22916b };
+    };
+    "LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib" =     {
+        hash2 = {length = 32, bytes = 0xbbe40df2 cfc8ad39 32977297 05826c01 ... 58c05d8f 0a0ad8f0 };
+    };
+    "LaunchScreen.storyboardc/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x1f255d5c c53b531e 3f29a940 6a8df49a ... bd8374f7 07f7d5c8 };
+    };
+    "LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib" =     {
+        hash2 = {length = 32, bytes = 0x54f3637f 671feba5 f19e82ec 4f4a7fb4 ... 89aa571f c8f053e2 };
+    };
+    "MaterialCommunityIcons.ttf" =     {
+        hash2 = {length = 32, bytes = 0x9e94d4db e2e87ea4 95f0d42d 879146bc ... 154a15ee fa37ef59 };
+    };
+    "MaterialIcons.ttf" =     {
+        hash2 = {length = 32, bytes = 0xef149f08 bdd2ff09 a4e2c857 3476b7b0 ... e59899e7 175bedda };
+    };
+    "Octicons.ttf" =     {
+        hash2 = {length = 32, bytes = 0x16db3480 53ea1125 99e2a635 6f6c1fa0 ... fadffcda 90e2227c };
+    };
+    "PrivacyInfo.xcprivacy" =     {
+        hash2 = {length = 32, bytes = 0x247f3151 b20fce83 8539dfa5 5860a7d0 ... b987d150 f71b9881 };
+    };
+    "RCT-Folly_privacy.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x33b8c15d 36986be3 8b5aed13 af2ce526 ... 041b2579 708aef82 };
+    };
+    "RNCAsyncStorage_resources.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x769abd21 d4155708 3902de0b 0c2715c5 ... d5ff2873 6edf432b };
+    };
+    "RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy" =     {
+        hash2 = {length = 32, bytes = 0x0b1287d0 e686cf86 7d38d97c ca5dc694 ... dd4bd2fd 5458a2f0 };
+    };
+    "RNImagePickerPrivacyInfo.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0xbcff015a 39e23ae5 6a678402 6310f3bf ... 70de1860 28b241c4 };
+    };
+    "RNImagePickerPrivacyInfo.bundle/PrivacyInfo.xcprivacy" =     {
+        hash2 = {length = 32, bytes = 0x33c2947f 165272ff 788ee01b 0d758c96 ... dc8aa50e 9157fd84 };
+    };
+    "RNSVGFilters.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0xc5b35758 a29d5085 252e572d 65a83e95 ... d8542c7a 9f21d0b4 };
+    };
+    "RNSVGFilters.bundle/RNSVGArithmeticFilter.iphoneos.metallib" =     {
+        hash2 = {length = 32, bytes = 0x691465fd f22be294 2a906482 998440cb ... 8add3395 c0b40ed9 };
+    };
+    "RNSVGFilters.bundle/RNSVGCompositeXor.iphoneos.metallib" =     {
+        hash2 = {length = 32, bytes = 0x2237a864 d7884ec5 daa98429 3d775be6 ... cb97b957 9953fff2 };
+    };
+    "React-Core_privacy.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x33cac4ba 38566d73 dbdb1c4f 724b1f60 ... d711d31e 47a5a0c2 };
+    };
+    "React-Core_privacy.bundle/PrivacyInfo.xcprivacy" =     {
+        hash2 = {length = 32, bytes = 0x7c08969e 459621a6 ecec043c cdb90126 ... 17c623da e2e11627 };
+    };
+    "React-cxxreact_privacy.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x88b8c122 24006f0e 54f707db 59bd62d2 ... 8e172567 74890fd0 };
+    };
+    "React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy" =     {
+        hash2 = {length = 32, bytes = 0x0587d155 c56a6f4f 0647ebc6 b6a0bd02 ... a9786b79 a96ad335 };
+    };
+    "ReactNativeBlobUtilPrivacyInfo.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x01cea51e ab4dc5d4 0e729c5a 2bb85517 ... 11461fc3 48b09b61 };
+    };
+    "ReactNativeBlobUtilPrivacyInfo.bundle/PrivacyInfo.xcprivacy" =     {
+        hash2 = {length = 32, bytes = 0x688af182 df18728c ecf2912b 863aa2b2 ... 1647f96c dc3da614 };
+    };
+    "SimpleLineIcons.ttf" =     {
+        hash2 = {length = 32, bytes = 0x3f501ddb 05c70829 bbb51cfe 9ca9fff5 ... 3ccf25df 767f0870 };
+    };
+    "Zocial.ttf" =     {
+        hash2 = {length = 32, bytes = 0xdd8ee403 bbcbf5e5 8b77dca4 ac03ebaf ... 9ca49043 5a86fa48 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon-mask.png" =     {
+        hash2 = {length = 32, bytes = 0x9adb8c5e fca932e2 b732b293 da813bd2 ... e2517fec 0f0b6a76 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon.png" =     {
+        hash2 = {length = 32, bytes = 0x2cdfeb8e 5ccde797 6f7012fb 8cce73af ... 09fed114 871c6cd8 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@2x.png" =     {
+        hash2 = {length = 32, bytes = 0x2b7443a9 a58e92ca 11a575bd c1159861 ... 0d602606 b302cd98 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@3x.png" =     {
+        hash2 = {length = 32, bytes = 0x3ddd0773 ed27e23d 25789f30 1731b3ac ... 1b838f89 c6d27225 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon.png" =     {
+        hash2 = {length = 32, bytes = 0xd03a5cd7 a66ef10c 5147916f 9d5878b2 ... 1cd9967e faa55afd };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@2x.png" =     {
+        hash2 = {length = 32, bytes = 0xab5613d2 ce70fa67 c5926e83 13536649 ... 6c5fe3ce c452e31a };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@3x.png" =     {
+        hash2 = {length = 32, bytes = 0xc4e54e6a 0a7de636 aa153378 fbc62ea4 ... 0df7b18f fd733f67 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon.png" =     {
+        hash2 = {length = 32, bytes = 0xb1bc1810 ca23e2c3 8cd76971 c43591d7 ... 2b057571 96ddb528 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@2x.png" =     {
+        hash2 = {length = 32, bytes = 0xcbdf9213 e55f65c4 8d076acd 8423b7c9 ... 95a38c4c d8a86461 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@3x.png" =     {
+        hash2 = {length = 32, bytes = 0xd05c9d30 d79f45a7 8e5585a2 e7ec67c6 ... 5059e8c8 7b33ce76 };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon.png" =     {
+        hash2 = {length = 32, bytes = 0xdc56b976 bd45638e 1125f668 9743525e ... 51994833 685a831f };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@2x.png" =     {
+        hash2 = {length = 32, bytes = 0xef13fc0d fc52ec23 817585fd 7e109fbd ... 71ac9b0e da12cc2c };
+    };
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@3x.png" =     {
+        hash2 = {length = 32, bytes = 0xb434a7cf 18c2d4ce 747c7094 2ea2fee2 ... 372f810b b9261ea5 };
+    };
+    "assets/node_modules/react-native-paper/src/assets/back-chevron.png" =     {
+        hash2 = {length = 32, bytes = 0xd17c915d 7fce424f 0184c2a8 55fcdc96 ... 0fd9a824 1a95543a };
+    };
+    "assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient-rotated.png" =     {
+        hash2 = {length = 32, bytes = 0xf9267f7e 0a85de53 2d97a333 0240d192 ... f05d21f1 177f04e7 };
+    };
+    "assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient.png" =     {
+        hash2 = {length = 32, bytes = 0xc6317a74 c927e7cc 522ec56e 469dce28 ... b71c384f 8c239f3b };
+    };
+    "assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/color-wheel.png" =     {
+        hash2 = {length = 32, bytes = 0x96562b61 5f903af1 ea1806dc b2a1bca8 ... 2e22f0fa d2d3870d };
+    };
+    "assets/src/assets/Activity.png" =     {
+        hash2 = {length = 32, bytes = 0x8e4be39a 1a0f7c17 82acf527 544aa066 ... 0174e670 97c6f6c1 };
+    };
+    "assets/src/assets/Calendar.png" =     {
+        hash2 = {length = 32, bytes = 0x8e96cc19 0ea5fa18 00a4d85e 68a6f657 ... 8cb4b5f1 e10caadd };
+    };
+    "assets/src/assets/Checksquare.png" =     {
+        hash2 = {length = 32, bytes = 0x6b0399b8 11495476 9913f1b2 d840ff34 ... 9fc989e6 04823c34 };
+    };
+    "assets/src/assets/Description.png" =     {
+        hash2 = {length = 32, bytes = 0x63474293 a0e632b5 97213477 12de13df ... b1bf5338 e53d2727 };
+    };
+    "assets/src/assets/Logout.png" =     {
+        hash2 = {length = 32, bytes = 0xf0c86a64 23471763 fa722cf4 46b30016 ... f0afa072 255b1a61 };
+    };
+    "assets/src/assets/Nonotification.png" =     {
+        hash2 = {length = 32, bytes = 0x648c8aaa 19959c5c 0b393e9f 5fccff02 ... 8e02c7b5 3237a9dc };
+    };
+    "assets/src/assets/Notification.png" =     {
+        hash2 = {length = 32, bytes = 0xff3900e1 cd03653c 47a0e6cf d2d2d452 ... f0667e76 5a6b47c2 };
+    };
+    "assets/src/assets/Plus.png" =     {
+        hash2 = {length = 32, bytes = 0x723cd295 6779a2de 152fc697 75b56950 ... ab30c57e d17a91af };
+    };
+    "assets/src/assets/Settings.png" =     {
+        hash2 = {length = 32, bytes = 0x817a9481 d5940270 2cbaf8c4 7f962489 ... 7315df4f 82c7ec46 };
+    };
+    "assets/src/assets/appointment.png" =     {
+        hash2 = {length = 32, bytes = 0x1582efc1 d2c84c12 dee81772 43aa4990 ... 57322794 d287d138 };
+    };
+    "assets/src/assets/appointment2.png" =     {
+        hash2 = {length = 32, bytes = 0xe8e9a011 057acecb 5000292c fa442172 ... cd25cfcc 2afc4b7e };
+    };
+    "assets/src/assets/arrow_back.png" =     {
+        hash2 = {length = 32, bytes = 0xe0d43784 ac583d4b fd0c300f acf79895 ... 1d4bd466 a6653427 };
+    };
+    "assets/src/assets/attach_file.png" =     {
+        hash2 = {length = 32, bytes = 0x25767486 5b3ec134 118de901 414b2e3b ... ee0ecb57 925d0e92 };
+    };
+    "assets/src/assets/attach_file2.png" =     {
+        hash2 = {length = 32, bytes = 0x56b070f3 20aa99f4 e8e9974c 142eec9b ... fcd592df 31d04ed6 };
+    };
+    "assets/src/assets/boardbox.png" =     {
+        hash2 = {length = 32, bytes = 0x2fc089a8 17f9cbb7 2a0af10d 0a2f4596 ... 24a0092e 71a3714f };
+    };
+    "assets/src/assets/cancel.png" =     {
+        hash2 = {length = 32, bytes = 0x019db721 a5efab65 e4d73080 86c3bb50 ... 03548987 f8064780 };
+    };
+    "assets/src/assets/check.png" =     {
+        hash2 = {length = 32, bytes = 0x0d052eca fc352b5a 222be12e 3695a446 ... 8bd1a41d 44ecad41 };
+    };
+    "assets/src/assets/contact.png" =     {
+        hash2 = {length = 32, bytes = 0xeefaad4b a957fe67 747136b9 48f521ab ... 0e580488 c3b4aa2a };
+    };
+    "assets/src/assets/contactimg.png" =     {
+        hash2 = {length = 32, bytes = 0xcb86e365 9c22b148 841da7ba 0e109248 ... d2443e8c 8b2bb049 };
+    };
+    "assets/src/assets/dark_mode.png" =     {
+        hash2 = {length = 32, bytes = 0xa105e200 612860b8 ab635686 aa5da329 ... aa2ed61e 83fa98a0 };
+    };
+    "assets/src/assets/detail.png" =     {
+        hash2 = {length = 32, bytes = 0xbed08b9d 3a216b80 109fcf0f 829a57a1 ... 6b273c24 2a466ba2 };
+    };
+    "assets/src/assets/detail2.png" =     {
+        hash2 = {length = 32, bytes = 0x4566b31b fe1ab459 101f9ef1 b289c593 ... 3faa3b21 a292b312 };
+    };
+    "assets/src/assets/downarrow.png" =     {
+        hash2 = {length = 32, bytes = 0x2b7da8ac fcd1c9a6 aa6e6273 2c79ea62 ... d177a45f 9f204885 };
+    };
+    "assets/src/assets/editing.png" =     {
+        hash2 = {length = 32, bytes = 0xd7bee82d dd8c9cd5 7f32a890 c83d808e ... 40cb8119 a1244659 };
+    };
+    "assets/src/assets/eye-closed.png" =     {
+        hash2 = {length = 32, bytes = 0x9c2d19fe f52933eb 5f0e44ae d3db3f76 ... d0d1c404 8175fc26 };
+    };
+    "assets/src/assets/eye-open.png" =     {
+        hash2 = {length = 32, bytes = 0xbe620aab 0fee9a65 208a6436 ed2b65f1 ... a280834a ea7e0ef1 };
+    };
+    "assets/src/assets/eyeoutline.png" =     {
+        hash2 = {length = 32, bytes = 0x471b01cf 976aa00c 718368f5 636ef9e7 ... 1cd32618 6401d8cb };
+    };
+    "assets/src/assets/formIcon.png" =     {
+        hash2 = {length = 32, bytes = 0x4f7a808b d019dea7 3cda1f05 33fd6ac5 ... 8c4e494a da5a3aa6 };
+    };
+    "assets/src/assets/home.png" =     {
+        hash2 = {length = 32, bytes = 0x3999e193 05f6c216 e012277b 65b70a18 ... 5a77c448 6d8e57fd };
+    };
+    "assets/src/assets/home2.png" =     {
+        hash2 = {length = 32, bytes = 0xd0bcac17 903dec56 040cc0b2 161eb1c1 ... bf4e67f7 a3d432ad };
+    };
+    "assets/src/assets/icons-zoom-in.png" =     {
+        hash2 = {length = 32, bytes = 0xcc3c3d73 35be7f8f f3e807d6 405336c3 ... 470cd41c 1d706b9b };
+    };
+    "assets/src/assets/icons-zoom-out.png" =     {
+        hash2 = {length = 32, bytes = 0x68024d13 fcad7b5d 1e4faf7b cf2f9173 ... 4ab6e902 25f41818 };
+    };
+    "assets/src/assets/menu.png" =     {
+        hash2 = {length = 32, bytes = 0x9036e5f0 516ed9d6 a244f4a5 e46d200d ... 42ac9724 0e11c582 };
+    };
+    "assets/src/assets/notifications.png" =     {
+        hash2 = {length = 32, bytes = 0x39958b20 b5d4cbf2 9df00f07 61e6b6b3 ... f5d7730a 572b4979 };
+    };
+    "assets/src/assets/profilesetting.png" =     {
+        hash2 = {length = 32, bytes = 0xa7b906dc 91bc9091 3e1473d1 efe2ad98 ... d308ef88 38aeb945 };
+    };
+    "assets/src/assets/rightarrow.png" =     {
+        hash2 = {length = 32, bytes = 0xef52d28e 44d363da 1d258cf7 d8d1f9c5 ... 707573c8 5834d9a6 };
+    };
+    "assets/src/assets/search.png" =     {
+        hash2 = {length = 32, bytes = 0x45414946 d469a3b8 2b76e4f7 696031e0 ... 58d45337 2dbf46ac };
+    };
+    "assets/src/assets/setting.png" =     {
+        hash2 = {length = 32, bytes = 0x2391d470 782bc288 da493061 a3fbb2e1 ... 6621e16f e747b3c5 };
+    };
+    "assets/src/assets/setting2.png" =     {
+        hash2 = {length = 32, bytes = 0xe33da08c bf07bd92 253f0c36 a0b9e9ba ... 29592df1 b100d12c };
+    };
+    "assets/src/assets/settingIcon.png" =     {
+        hash2 = {length = 32, bytes = 0xda337373 fc15cc5e 48ee76ce 5d3962a8 ... 973f0af5 5e53ae4e };
+    };
+    "assets/src/assets/splashscreen.png" =     {
+        hash2 = {length = 32, bytes = 0x3c7a8a6e 3fa4c9f3 f6d1fb4e a69bded4 ... 16169811 f742003c };
+    };
+    "assets/src/assets/tick.png" =     {
+        hash2 = {length = 32, bytes = 0x0cf82cff 9962ff95 e6c5b13d b7ad54bb ... 6d1d0bc2 7cd32a59 };
+    };
+    "assets/src/assets/time.png" =     {
+        hash2 = {length = 32, bytes = 0xb229f616 3626cd1b 126f4615 ca6f77e2 ... b7904a33 232395bc };
+    };
+    "assets/src/assets/trash-2.png" =     {
+        hash2 = {length = 32, bytes = 0xa8e75903 e8be20ec fe381aa1 703ddd24 ... d67b2cd7 6a421fc2 };
+    };
+    "assets/src/assets/uparrow.png" =     {
+        hash2 = {length = 32, bytes = 0x9d6f61d4 0f9c0260 c99d96c0 baed9a61 ... 6a39e32a ea15fee2 };
+    };
+    "assets/src/assets/uploadicon.png" =     {
+        hash2 = {length = 32, bytes = 0x2fed9bff 3c2aee51 0e6adc5a 0c49c41a ... ea5d5d2a 56f11312 };
+    };
+    "assets/src/assets/userIcon4.png" =     {
+        hash2 = {length = 32, bytes = 0xe2728b89 ee5ec541 1d01dea1 608108c9 ... 36e7e862 23fcd142 };
+    };
+    "boost_privacy.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x35419e6a b743b410 99cde122 fffdde76 ... d68ae790 5e18fe40 };
+    };
+    "embedded.mobileprovision" =     {
+        hash2 = {length = 32, bytes = 0x92040b71 9113ff6b 3659507a 4ea7d444 ... ff0ca14c 92289906 };
+    };
+    "glog_privacy.bundle/Info.plist" =     {
+        hash2 = {length = 32, bytes = 0x95251335 df18c121 37eed66a 9ed22070 ... 76f138f5 366f2aac };
+    };
+    "main.jsbundle" =     {
+        hash2 = {length = 32, bytes = 0xaf90c51f a7ffd925 16dc05ca f4282945 ... ed4f37ae f30021af };
+    };
+}, AnyHashable("files"): {
+    "AntDesign.ttf" = {length = 20, bytes = 0x4e77868439280fb434d4697c7b911271406c81f3};
+    "Entypo.ttf" = {length = 20, bytes = 0x12b5670eb178138f77285d5f2c246d3cc5fa67d6};
+    "EvilIcons.ttf" = {length = 20, bytes = 0x91d377ea3cf47490b256c2ed081704a7dabdae0c};
+    "Feather.ttf" = {length = 20, bytes = 0xe6604258b1ced5efd51360875d782fca65381d47};
+    "FontAwesome.ttf" = {length = 20, bytes = 0x13b1eab65a983c7a73bc7997c479d66943f7c6cb};
+    "FontAwesome5_Brands.ttf" = {length = 20, bytes = 0x3fa2d67cef22da5c3f3eb5730c6afbd6fecf0372};
+    "FontAwesome5_Regular.ttf" = {length = 20, bytes = 0x7d849a3981a716e2ba4a84634bc57d0b8054a6a3};
+    "FontAwesome5_Solid.ttf" = {length = 20, bytes = 0xc1b9fae262f42868c075ac865a8ab34920e20a2c};
+    "FontAwesome6_Brands.ttf" = {length = 20, bytes = 0x7ce89c71d5a51ac65b159c71422783dd86529c66};
+    "FontAwesome6_Regular.ttf" = {length = 20, bytes = 0x775e2ecfc18d22b177274453d4c014ca6be63208};
+    "FontAwesome6_Solid.ttf" = {length = 20, bytes = 0x2b8e11389d98122399667cf64941eb58497dc128};
+    "Fontisto.ttf" = {length = 20, bytes = 0xc090a3ec96a3f1bb9b615c2f3f204ce0dcdcdbc3};
+    "Foundation.ttf" = {length = 20, bytes = 0x4b2bce6c792493a4a5716b6fec2dbefe89492c3f};
+    "Frameworks/hermes.framework/Info.plist" = {length = 20, bytes = 0x9349ed9a5d4827eb0f0463af3728c7fe7b1875e5};
+    "Frameworks/hermes.framework/_CodeSignature/CodeResources" = {length = 20, bytes = 0x0f9342fd07fafaa6df743828b043e01a90e70ff8};
+    "Frameworks/hermes.framework/hermes" = {length = 20, bytes = 0x72515aa54c9f874adfaea9bdb4af2172030fef14};
+    "Info.plist" = {length = 20, bytes = 0xf1b25ea0640a5826850b3df96f50f15be322c905};
+    "Ionicons.ttf" = {length = 20, bytes = 0x86e07c3d974eb09099e6e5a9b3b8310303cf0feb};
+    "LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib" = {length = 20, bytes = 0x3fdcfd426a585ec7db13033938ebf14fcc55fd15};
+    "LaunchScreen.storyboardc/Info.plist" = {length = 20, bytes = 0x9f6b7c82c0e97c4e979211b7d69ec84094714f15};
+    "LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib" = {length = 20, bytes = 0x65580cd7e2b065c667c2181a23417b06dd5b6b67};
+    "MaterialCommunityIcons.ttf" = {length = 20, bytes = 0x4c2a838b00dbb5e8bb1b368fce0de534e8eb241c};
+    "MaterialIcons.ttf" = {length = 20, bytes = 0x7e02c3f005532ff4d24148567c84089756a7848a};
+    "Octicons.ttf" = {length = 20, bytes = 0x56acefc0731f35ee23b195b1c8cb5fa94a0db97b};
+    PkgInfo = {length = 20, bytes = 0x9f9eea0cfe2d65f2c3d6b092e375b40782d08f31};
+    "PrivacyInfo.xcprivacy" = {length = 20, bytes = 0x096d28d91df584981a11abd613c071f9ad5cad30};
+    "RCT-Folly_privacy.bundle/Info.plist" = {length = 20, bytes = 0xeff60700b3c95ea25858d47c04efbfb2b3ca02a6};
+    "RNCAsyncStorage_resources.bundle/Info.plist" = {length = 20, bytes = 0xa125b7da2c559cb203aa97f318705d636d37a3a2};
+    "RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy" = {length = 20, bytes = 0xb0f0dfc82c17545c123fc70645646c9296e55a03};
+    "RNImagePickerPrivacyInfo.bundle/Info.plist" = {length = 20, bytes = 0xdd3920ef0492899678f4336f34aa7814e04727d1};
+    "RNImagePickerPrivacyInfo.bundle/PrivacyInfo.xcprivacy" = {length = 20, bytes = 0xea7cf445f965f39f0220371ed1f8ed9c27ff4d8a};
+    "RNSVGFilters.bundle/Info.plist" = {length = 20, bytes = 0xeb07dc963e83a9322c731b91fbe84ff4c9173c23};
+    "RNSVGFilters.bundle/RNSVGArithmeticFilter.iphoneos.metallib" = {length = 20, bytes = 0xf952dec4fcc78214b9fb0199da8dcf6f887390ae};
+    "RNSVGFilters.bundle/RNSVGCompositeXor.iphoneos.metallib" = {length = 20, bytes = 0xb8187dac3ecfd0410e2c1b6576e1fd5f771112c3};
+    "React-Core_privacy.bundle/Info.plist" = {length = 20, bytes = 0x7b295ff64680ded74c18ac2ab9c618b1a4dee824};
+    "React-Core_privacy.bundle/PrivacyInfo.xcprivacy" = {length = 20, bytes = 0x65a85c3a24d211c24976f361d31aa000a3ea6ccb};
+    "React-cxxreact_privacy.bundle/Info.plist" = {length = 20, bytes = 0x5890d0025cbdc94300ecc3b2dc68546e77a03e83};
+    "React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy" = {length = 20, bytes = 0x77125015d43bede7e7064074541666b886a62788};
+    "ReactNativeBlobUtilPrivacyInfo.bundle/Info.plist" = {length = 20, bytes = 0x5db7b2c6800c62fb49302a2576fe8f682be63989};
+    "ReactNativeBlobUtilPrivacyInfo.bundle/PrivacyInfo.xcprivacy" = {length = 20, bytes = 0xffa45f28b1f7daef7a5d2e5c273c7110d45699de};
+    "SimpleLineIcons.ttf" = {length = 20, bytes = 0x9ffb81a5a11112e292f2cc323e98486bad597599};
+    "Zocial.ttf" = {length = 20, bytes = 0x6a48a962b06cc3acbdfd61df0d9a34744eea5e8d};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon-mask.png" = {length = 20, bytes = 0xa1744b39a0eda025e4c8b572c6fd019e18607bb8};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon.png" = {length = 20, bytes = 0x91e2ce8b58a725d5ecd084522a75eaca15b9ec0c};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@2x.png" = {length = 20, bytes = 0xad2bc6f26e2e3cc488b4872c205f8ddad0c90fc5};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@3x.png" = {length = 20, bytes = 0xf24146f15bfb1dfaf0e3255c16b85485b1e27810};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon.png" = {length = 20, bytes = 0x2958c643482f074764f9d3c9453fbae5c46d578a};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@2x.png" = {length = 20, bytes = 0x2d503d58f6f9b3484e444e7b5480a362f15c4d1a};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@3x.png" = {length = 20, bytes = 0xb5718082c5e9687ab51045c16bbb52e2e13c05ef};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon.png" = {length = 20, bytes = 0xf12b4590aed6662658c03a876ebac07f3ade8407};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@2x.png" = {length = 20, bytes = 0x3c7ec73d74742832ab10010dc827bf8c40e31050};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@3x.png" = {length = 20, bytes = 0xcc58502572586a5b03253d55363e2b7189d6488f};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon.png" = {length = 20, bytes = 0xa7d893de300737a3703700ed8ab1e9707725904b};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@2x.png" = {length = 20, bytes = 0x44b676bad17ab23d7d586f6a6041495db4dd7fc5};
+    "assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@3x.png" = {length = 20, bytes = 0x03c3b242263584cc0294f8a1067823016c2074b0};
+    "assets/node_modules/react-native-paper/src/assets/back-chevron.png" = {length = 20, bytes = 0x4837fe4eb6d2c90bfb7bba291296639c26d4ab63};
+    "assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient-rotated.png" = {length = 20, bytes = 0xbbd212697c015bf7f78b9c7a623e92f6a9860c74};
+    "assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient.png" = {length = 20, bytes = 0x3d7e381a7ff5799cff1dd65048c36722d69fb5ee};
+    "assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/color-wheel.png" = {length = 20, bytes = 0xee682fea3ce27cf9d358952f500d27084940463b};
+    "assets/src/assets/Activity.png" = {length = 20, bytes = 0xcaacaafd09433e390b1627a76ce5e6ae11ba99ae};
+    "assets/src/assets/Calendar.png" = {length = 20, bytes = 0x8e204f88c0240d45e5134062ff15d8109bf01ab5};
+    "assets/src/assets/Checksquare.png" = {length = 20, bytes = 0x0220c98d182c8786b008b88532de1807d52472f4};
+    "assets/src/assets/Description.png" = {length = 20, bytes = 0xcd6178598c2e268f08d3c1d311a15346b5eabed0};
+    "assets/src/assets/Logout.png" = {length = 20, bytes = 0x7d25608428312df9b884e93aa4409543ed3d3d02};
+    "assets/src/assets/Nonotification.png" = {length = 20, bytes = 0x2aefb306230f481c3d652fbb51df91976448572a};
+    "assets/src/assets/Notification.png" = {length = 20, bytes = 0x2ddb5428eb851a222541ef62a4876397240abbdc};
+    "assets/src/assets/Plus.png" = {length = 20, bytes = 0xb5a5dcc99db41f46dc5f75a5fe407e5a204b3bcf};
+    "assets/src/assets/Settings.png" = {length = 20, bytes = 0xbf283b72fa98e947ffbc34afe1982406aa9aa55c};
+    "assets/src/assets/appointment.png" = {length = 20, bytes = 0x2217f516dabee415aead89dfa8cb85fde2c750d9};
+    "assets/src/assets/appointment2.png" = {length = 20, bytes = 0xdb4b37d06495ba540f60da81f7d0b3b864ee33a6};
+    "assets/src/assets/arrow_back.png" = {length = 20, bytes = 0x9772500dbd937526b41e0816ac1210522b88cb18};
+    "assets/src/assets/attach_file.png" = {length = 20, bytes = 0xcd98760c85343c57c0b8cbd37df03fc8d2d09204};
+    "assets/src/assets/attach_file2.png" = {length = 20, bytes = 0xa1662b4129beb97bbe93f63fa55c9ed4aeecaec4};
+    "assets/src/assets/boardbox.png" = {length = 20, bytes = 0x3aa8d2ff45d3486ffe7ebf24d08f47f9eda4ad44};
+    "assets/src/assets/cancel.png" = {length = 20, bytes = 0x7d05dacbd43c94d076afd8979bfc8c8ad4073d3f};
+    "assets/src/assets/check.png" = {length = 20, bytes = 0xbaafb8a47833f6d5e3eebc8fdb4a626a49c01807};
+    "assets/src/assets/contact.png" = {length = 20, bytes = 0x25ef0731613ba016012869c649fc328618ce3a22};
+    "assets/src/assets/contactimg.png" = {length = 20, bytes = 0x66b011b2c4c119e3386b4c00c6b5fd1f11787089};
+    "assets/src/assets/dark_mode.png" = {length = 20, bytes = 0x49627182ee5ba7f81febffbd122265de8be80799};
+    "assets/src/assets/detail.png" = {length = 20, bytes = 0x882ac4d97a040c9a11b5419994b351d18520d674};
+    "assets/src/assets/detail2.png" = {length = 20, bytes = 0x7fbb387e2846c36f9e71b5024d513fe7509669ab};
+    "assets/src/assets/downarrow.png" = {length = 20, bytes = 0xcce3f5b5cf7faed47367f8247cc40b5a033b6e40};
+    "assets/src/assets/editing.png" = {length = 20, bytes = 0x911bcd9a22c0df7d4dca7b832eceae825e950af7};
+    "assets/src/assets/eye-closed.png" = {length = 20, bytes = 0x87d0cf1fd5fd9dbe0292f3d63ce0d8db65aaea78};
+    "assets/src/assets/eye-open.png" = {length = 20, bytes = 0xe1e81355073cdef943618f8227f76d239b1a9ced};
+    "assets/src/assets/eyeoutline.png" = {length = 20, bytes = 0x63c9faf7a158090c0b702539ffbe62b6805355e5};
+    "assets/src/assets/formIcon.png" = {length = 20, bytes = 0x0e54500db2d3379af0d28719f5f61a14f4b0e2e0};
+    "assets/src/assets/home.png" = {length = 20, bytes = 0xc7caa00e425f528cd1d837d3a1ab789b5cc02cdd};
+    "assets/src/assets/home2.png" = {length = 20, bytes = 0x03ac4cd2ec438e3c00eff1a63693fc869c64b506};
+    "assets/src/assets/icons-zoom-in.png" = {length = 20, bytes = 0x1a1e434acd0e23574337b6872b0a4ac27ec3423c};
+    "assets/src/assets/icons-zoom-out.png" = {length = 20, bytes = 0xe87fb3a53f8529a4ed90baf583c6381e6c39b7d2};
+    "assets/src/assets/menu.png" = {length = 20, bytes = 0xcbac3eb0af189daffa9b6bcf8335186be3f8b11c};
+    "assets/src/assets/notifications.png" = {length = 20, bytes = 0xf4dbb69e7d5d5294428a7631a7268b06ce473440};
+    "assets/src/assets/profilesetting.png" = {length = 20, bytes = 0xa710b23cecadf949556c0e369b23ee9d5659a5fe};
+    "assets/src/assets/rightarrow.png" = {length = 20, bytes = 0x0e919b26261ba1e2d77577608a49cde5d5030a93};
+    "assets/src/assets/search.png" = {length = 20, bytes = 0xbc2862fe07795164d3ece5847554573e8ea9ed18};
+    "assets/src/assets/setting.png" = {length = 20, bytes = 0x4b78e3bf797845f06be09fe5d3a0f43d3d1adc89};
+    "assets/src/assets/setting2.png" = {length = 20, bytes = 0x4f3cc8e6314ecaeccd9ca740e085ea875c43843f};
+    "assets/src/assets/settingIcon.png" = {length = 20, bytes = 0xd59776508555a7a44b69e620b5991cbff60d4682};
+    "assets/src/assets/splashscreen.png" = {length = 20, bytes = 0x059d5017a8c4e216ffdc214027cae00a8baeefd9};
+    "assets/src/assets/tick.png" = {length = 20, bytes = 0xe5929f9c9a718d41c7841743c240e789c90197d6};
+    "assets/src/assets/time.png" = {length = 20, bytes = 0xa0660a1cefe019df5d3659c9250b854fde0f2a3c};
+    "assets/src/assets/trash-2.png" = {length = 20, bytes = 0x380dec8cf99364f79f3d1e597e6e540ed0fe39dc};
+    "assets/src/assets/uparrow.png" = {length = 20, bytes = 0x9e82e24774152d9c1d404d2ab4fedbf16d5099fd};
+    "assets/src/assets/uploadicon.png" = {length = 20, bytes = 0x2caa4c4d2b9a182d0670e9722985f373c3e2f03b};
+    "assets/src/assets/userIcon4.png" = {length = 20, bytes = 0xba1b130bbcc5bba7859058179f25766dbf9f519b};
+    "boost_privacy.bundle/Info.plist" = {length = 20, bytes = 0x58f53337e97abb62b8ef0c1507952c8cce56ceee};
+    "embedded.mobileprovision" = {length = 20, bytes = 0xdb67ce6b81f3cb32520642c09715c9c4b2a3becc};
+    "glog_privacy.bundle/Info.plist" = {length = 20, bytes = 0x0423b2f1641e08e5ac663caeba0a3431d5eb6623};
+    "main.jsbundle" = {length = 20, bytes = 0xae509b0694f706824bd1b106de5122ebb848fb49};
+}, AnyHashable("rules"): {
+    "^.*" = 1;
+    "^.*\\.lproj/" =     {
+        optional = 1;
+        weight = 1000;
+    };
+    "^.*\\.lproj/locversion.plist$" =     {
+        omit = 1;
+        weight = 1100;
+    };
+    "^Base\\.lproj/" =     {
+        weight = 1010;
+    };
+    "^version.plist$" = 1;
+}], enableSignatureValidation: true)'
+2025-03-21 20:06:07 +0000  Sending request 8CED6F6A-B7A4-495F-95CB-609412411FA5 to <https://developerservices2.apple.com/services/v1/certificates> for session <DVTServicesAccountBasedSession: 0x600019e63d20; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>.
+Method: POST
+
+Headers:
+{
+    Accept = "application/vnd.api+json";
+    "Accept-Encoding" = "gzip, deflate";
+    "Content-Length" = 104;
+    "Content-Type" = "application/vnd.api+json";
+    DSESSIONID = a8r685varlipvqr0qpnr7ioeded8ombn67v01mq2rsl5ks4eor8;
+    "User-Agent" = Xcode;
+    "X-Apple-App-Info" = "com.apple.gs.xcode.auth";
+    "X-Apple-GS-Token" = "AAAABLwIAAAAAGfdvAoRDWdzLnhjb2RlLmF1dGi9AFkTF0YfWbaYNUwByGZF2NRp0GYBtSKv7O1ko7LtlwPYNcP3HCd0TpzA72zvwLh+/h1nv31H/XfXFIIgFUVLl8gu/f2Dbv7ImaSLAQihwVwvx0BbB3tcWMOPGi08+/pqKigTBH070EPwOyJxuxAT1gecud8J";
+    "X-Apple-I-Identity-Id" = "000023-10-39f2d643-fc06-4a5d-a2b8-dc16c2e74d3f";
+    "X-HTTP-Method-Override" = GET;
+    "X-MMe-Client-Info" = "<Mac15,12> <macOS;14.3;23D2057> <com.apple.AuthKit/1 (com.apple.dt.Xcode/22622)>";
+    "X-Mme-Device-Id" = "B46DCBE2-7F2A-5769-BAAA-FA5914B74F4A";
+    "X-Xcode-Version" = "15.4 (15F31d)";
+}
+
+Payload:
+{"urlEncodedQueryParams":"teamId=33R6VMZWGL&filter%5BcertificateType%5D=DISTRIBUTION_MANAGED&limit=200"}
+2025-03-21 20:06:08 +0000  Received response for 8CED6F6A-B7A4-495F-95CB-609412411FA5 @ <https://developerservices2.apple.com/services/v1/certificates>. Code = 0
+2025-03-21 20:06:08 +0000  Response payload: {
+  "data" : [ {
+    "type" : "certificates",
+    "id" : "D8B3A33Z3C",
+    "attributes" : {
+      "requesterEmail" : "unclenenn@gmail.com",
+      "serialNumber" : "2F8564798D5553D2AEC28328E13E058F",
+      "certificateContent" : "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",
+      "displayName" : "Glenn Allen",
+      "requesterLastName" : "Allen",
+      "csrContent" : null,
+      "machineName" : null,
+      "platform" : null,
+      "requesterFirstName" : "Glenn",
+      "machineId" : null,
+      "name" : "Apple Distribution: Glenn Allen",
+      "responseId" : "f40d3512-0afe-464a-804b-a894fbe5ee52",
+      "expirationDate" : "2026-03-21T19:56:00.000+00:00",
+      "certificateType" : "DISTRIBUTION_MANAGED"
+    },
+    "links" : {
+      "self" : "https://developerservices2.apple.com:443/services/v1/certificates/D8B3A33Z3C"
+    }
+  } ],
+  "links" : {
+    "self" : "https://developerservices2.apple.com:443/services/v1/certificates?filter%5BcertificateType%5D=DISTRIBUTION_MANAGED&limit=200"
+  },
+  "meta" : {
+    "paging" : {
+      "total" : 1,
+      "limit" : 200
+    }
+  }
+}
+
+2025-03-21 20:06:08 +0000  Sending request 542C5F1B-FB12-4053-A4D5-3E141BDA3837 to <https://developerservices3.apple.com/services/v1/batch> for session <DVTServicesAccountBasedSession: 0x600019e63d20; account='<DVTAppleIDBasedDeveloperAccount: 0x600006572cc0; username='unclenenn@gmail.com'>'>.
+Method: POST
+
+Headers:
+{
+    Accept = "application/vnd.api+json";
+    "Accept-Encoding" = "gzip, deflate";
+    "Content-Length" = 488;
+    "Content-Type" = "application/vnd.api+json";
+    DSESSIONID = a8r685varlipvqr0qpnr7ioeded8ombn67v01mq2rsl5ks4eor8;
+    "User-Agent" = Xcode;
+    "X-Apple-App-Info" = "com.apple.gs.xcode.auth";
+    "X-Apple-GS-Token" = "AAAABLwIAAAAAGfdvAoRDWdzLnhjb2RlLmF1dGi9AFkTF0YfWbaYNUwByGZF2NRp0GYBtSKv7O1ko7LtlwPYNcP3HCd0TpzA72zvwLh+/h1nv31H/XfXFIIgFUVLl8gu/f2Dbv7ImaSLAQihwVwvx0BbB3tcWMOPGi08+/pqKigTBH070EPwOyJxuxAT1gecud8J";
+    "X-Apple-I-Identity-Id" = "000023-10-39f2d643-fc06-4a5d-a2b8-dc16c2e74d3f";
+    "X-MMe-Client-Info" = "<Mac15,12> <macOS;14.3;23D2057> <com.apple.AuthKit/1 (com.apple.dt.Xcode/22622)>";
+    "X-Mme-Device-Id" = "B46DCBE2-7F2A-5769-BAAA-FA5914B74F4A";
+    "X-Xcode-Version" = "15.4 (15F31d)";
+}
+
+Payload:
+{"data":{"attributes":{"resourceVersion":"1","teamId":"33R6VMZWGL","resourceList":[{"data":{"attributes":{"cdHashSha256":"75743024E03CCB53CBD72191ACA7582B8035EBC74327F9E116E17A2ACA90CBAE","teamId":"33R6VMZWGL","digestHash":"75743024E03CCB53CBD72191ACA7582B8035EBC74327F9E116E17A2ACA90CBAE","name":"0"},"type":"codeSignatures","relationships":{"certificate":{"data":{"id":"D8B3A33Z3C","type":"certificates"}},"bundleId":{"data":{"id":"7Z7CCM9X5X","type":"bundleIds"}}}}}]},"type":"batch"}}
+2025-03-21 20:06:08 +0000  Received response for 542C5F1B-FB12-4053-A4D5-3E141BDA3837 @ <https://developerservices3.apple.com/services/v1/batch>. Code = 0
+2025-03-21 20:06:08 +0000  Response payload: {
+  "data" : {
+    "type" : "batch",
+    "id" : "8c157564-04b8-417b-9329-a92f39f5c54c",
+    "attributes" : {
+      "responseId" : "8c157564-04b8-417b-9329-a92f39f5c54c",
+      "resourceList" : [ {
+        "type" : "codeSignatures",
+        "id" : "5a87e30c-67f9-4afe-9ee4-a6f2c43cf235",
+        "attributes" : {
+          "digestHash" : "75743024E03CCB53CBD72191ACA7582B8035EBC74327F9E116E17A2ACA90CBAE",
+          "cdHashSha256" : "75743024E03CCB53CBD72191ACA7582B8035EBC74327F9E116E17A2ACA90CBAE",
+          "signature" : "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",
+          "name" : "0",
+          "responseId" : "8c157564-04b8-417b-9329-a92f39f5c54c",
+          "cmsSignature" : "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",
+          "timestamp" : false
+        },
+        "relationships" : {
+          "bundleId" : {
+            "data" : {
+              "type" : "bundleIds",
+              "id" : "7Z7CCM9X5X"
+            },
+            "links" : {
+              "self" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/5a87e30c-67f9-4afe-9ee4-a6f2c43cf235/relationships/bundleId"
+              },
+              "related" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/5a87e30c-67f9-4afe-9ee4-a6f2c43cf235/bundleId"
+              }
+            }
+          },
+          "certificate" : {
+            "data" : {
+              "type" : "certificates",
+              "id" : "D8B3A33Z3C"
+            },
+            "links" : {
+              "self" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/5a87e30c-67f9-4afe-9ee4-a6f2c43cf235/relationships/certificate"
+              },
+              "related" : {
+                "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/5a87e30c-67f9-4afe-9ee4-a6f2c43cf235/certificate"
+              }
+            }
+          }
+        },
+        "links" : {
+          "self" : {
+            "href" : "https://developerservices3.apple.com:443/services/v1/codeSignatures/5a87e30c-67f9-4afe-9ee4-a6f2c43cf235"
+          }
+        }
+      } ],
+      "resourceVersion" : "1"
+    },
+    "links" : {
+      "self" : "https://developerservices3.apple.com:443/services/v1/batch/8c157564-04b8-417b-9329-a92f39f5c54c"
+    }
+  },
+  "links" : {
+    "self" : "https://developerservices3.apple.com:443/services/v1/batch"
+  }
+}
+
+2025-03-21 20:06:08 +0000  Remote signature for /var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app (arch: arm64) is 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
+2025-03-21 20:06:08 +0000  invoking codesign: <NSConcreteTask: 0x60000d9f9ea0; launchPath='/usr/bin/codesign', arguments='(
+    "-e",
+    "--edit-cms",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/cms~~~eTeId4",
+    "/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app"
+)'>
+2025-03-21 20:06:08 +0000  codesign output: 
+2025-03-21 20:06:08 +0000  Processing step: IDEDistributionZipODRItemStep
+2025-03-21 20:06:08 +0000  Skipping step: IDEDistributionZipODRItemStep because it said so
+2025-03-21 20:06:08 +0000  Skipping step: IDEDistributionZipODRItemStep because it said so
+2025-03-21 20:06:08 +0000  Processing step: IDEDistributionCreateIPAStep
+2025-03-21 20:06:08 +0000  Running /usr/bin/ditto '-V' '-c' '-k' '--norsrc' '/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root' '/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Packages/RiverCityGutter.ipa'
+2025-03-21 20:06:08 +0000  >>> Copying /var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root 
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/_CodeSignature/CodeResources ... 
+2025-03-21 20:06:08 +0000  30425 bytes for ./Payload/RiverCityGutter.app/_CodeSignature/CodeResources
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/Fontisto.ttf ... 
+2025-03-21 20:06:08 +0000  313528 bytes for ./Payload/RiverCityGutter.app/Fontisto.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/Octicons.ttf ... 
+2025-03-21 20:06:08 +0000  49404 bytes for ./Payload/RiverCityGutter.app/Octicons.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/Feather.ttf ... 
+2025-03-21 20:06:08 +0000  56228 bytes for ./Payload/RiverCityGutter.app/Feather.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/FontAwesome6_Regular.ttf ... 
+2025-03-21 20:06:08 +0000  67976 bytes for ./Payload/RiverCityGutter.app/FontAwesome6_Regular.ttf
+copying file ./Payload/RiverCityGutter.app/Entypo.ttf ... 
+2025-03-21 20:06:08 +0000  66200 bytes for ./Payload/RiverCityGutter.app/Entypo.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/RNImagePickerPrivacyInfo.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:08 +0000  905 bytes for ./Payload/RiverCityGutter.app/RNImagePickerPrivacyInfo.bundle/PrivacyInfo.xcprivacy
+copying file ./Payload/RiverCityGutter.app/RNImagePickerPrivacyInfo.bundle/Info.plist ... 
+2025-03-21 20:06:08 +0000  795 bytes for ./Payload/RiverCityGutter.app/RNImagePickerPrivacyInfo.bundle/Info.plist
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/FontAwesome5_Brands.ttf ... 
+2025-03-21 20:06:08 +0000  134040 bytes for ./Payload/RiverCityGutter.app/FontAwesome5_Brands.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/MaterialCommunityIcons.ttf ... 
+2025-03-21 20:06:08 +0000  1147844 bytes for ./Payload/RiverCityGutter.app/MaterialCommunityIcons.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/glog_privacy.bundle/Info.plist ... 
+770 bytes for ./Payload/RiverCityGutter.app/glog_privacy.bundle/Info.plist
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/AntDesign.ttf ... 
+2025-03-21 20:06:08 +0000  70344 bytes for ./Payload/RiverCityGutter.app/AntDesign.ttf
+copying file ./Payload/RiverCityGutter.app/RiverCityGutter ... 
+2025-03-21 20:06:08 +0000  8269040 bytes for ./Payload/RiverCityGutter.app/RiverCityGutter
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/Foundation.ttf ... 
+2025-03-21 20:06:08 +0000  56976 bytes for ./Payload/RiverCityGutter.app/Foundation.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/Ionicons.ttf ... 
+2025-03-21 20:06:08 +0000  442604 bytes for ./Payload/RiverCityGutter.app/Ionicons.ttf
+copying file ./Payload/RiverCityGutter.app/FontAwesome5_Solid.ttf ... 
+2025-03-21 20:06:08 +0000  202744 bytes for ./Payload/RiverCityGutter.app/FontAwesome5_Solid.ttf
+copying file ./Payload/RiverCityGutter.app/FontAwesome5_Regular.ttf ... 
+2025-03-21 20:06:08 +0000  33736 bytes for ./Payload/RiverCityGutter.app/FontAwesome5_Regular.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:08 +0000  552 bytes for ./Payload/RiverCityGutter.app/React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy
+copying file ./Payload/RiverCityGutter.app/React-cxxreact_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:08 +0000  793 bytes for ./Payload/RiverCityGutter.app/React-cxxreact_privacy.bundle/Info.plist
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/FontAwesome.ttf ... 
+2025-03-21 20:06:08 +0000  165548 bytes for ./Payload/RiverCityGutter.app/FontAwesome.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/Zocial.ttf ... 
+2025-03-21 20:06:08 +0000  25788 bytes for ./Payload/RiverCityGutter.app/Zocial.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/RCT-Folly_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:08 +0000  787 bytes for ./Payload/RiverCityGutter.app/RCT-Folly_privacy.bundle/Info.plist
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/EvilIcons.ttf ... 
+2025-03-21 20:06:08 +0000  13456 bytes for ./Payload/RiverCityGutter.app/EvilIcons.ttf
+2025-03-21 20:06:08 +0000  copying file ./Payload/RiverCityGutter.app/main.jsbundle ... 
+2025-03-21 20:06:09 +0000  5722410 bytes for ./Payload/RiverCityGutter.app/main.jsbundle
+copying file ./Payload/RiverCityGutter.app/FontAwesome6_Solid.ttf ... 
+2025-03-21 20:06:09 +0000  423676 bytes for ./Payload/RiverCityGutter.app/FontAwesome6_Solid.ttf
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/PrivacyInfo.xcprivacy ... 
+501 bytes for ./Payload/RiverCityGutter.app/PrivacyInfo.xcprivacy
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib ... 
+2025-03-21 20:06:09 +0000  3823 bytes for ./Payload/RiverCityGutter.app/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib ... 
+2025-03-21 20:06:09 +0000  924 bytes for ./Payload/RiverCityGutter.app/LaunchScreen.storyboardc/UIViewController-01J-lp-oVM.nib
+copying file ./Payload/RiverCityGutter.app/LaunchScreen.storyboardc/Info.plist ... 
+2025-03-21 20:06:09 +0000  258 bytes for ./Payload/RiverCityGutter.app/LaunchScreen.storyboardc/Info.plist
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/RNSVGFilters.bundle/RNSVGArithmeticFilter.iphoneos.metallib ... 
+2025-03-21 20:06:09 +0000  3993 bytes for ./Payload/RiverCityGutter.app/RNSVGFilters.bundle/RNSVGArithmeticFilter.iphoneos.metallib
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/RNSVGFilters.bundle/RNSVGCompositeXor.iphoneos.metallib ... 
+2025-03-21 20:06:09 +0000  3509 bytes for ./Payload/RiverCityGutter.app/RNSVGFilters.bundle/RNSVGCompositeXor.iphoneos.metallib
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/RNSVGFilters.bundle/Info.plist ... 
+2025-03-21 20:06:09 +0000  772 bytes for ./Payload/RiverCityGutter.app/RNSVGFilters.bundle/Info.plist
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/boost_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:09 +0000  773 bytes for ./Payload/RiverCityGutter.app/boost_privacy.bundle/Info.plist
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/Frameworks/hermes.framework/_CodeSignature/CodeResources ... 
+2025-03-21 20:06:09 +0000  1798 bytes for ./Payload/RiverCityGutter.app/Frameworks/hermes.framework/_CodeSignature/CodeResources
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/Frameworks/hermes.framework/hermes ... 
+2025-03-21 20:06:09 +0000  4663360 bytes for ./Payload/RiverCityGutter.app/Frameworks/hermes.framework/hermes
+copying file ./Payload/RiverCityGutter.app/Frameworks/hermes.framework/Info.plist ... 
+2025-03-21 20:06:09 +0000  859 bytes for ./Payload/RiverCityGutter.app/Frameworks/hermes.framework/Info.plist
+copying file ./Payload/RiverCityGutter.app/SimpleLineIcons.ttf ... 
+2025-03-21 20:06:09 +0000  54056 bytes for ./Payload/RiverCityGutter.app/SimpleLineIcons.ttf
+copying file ./Payload/RiverCityGutter.app/FontAwesome6_Brands.ttf ... 
+2025-03-21 20:06:09 +0000  209376 bytes for ./Payload/RiverCityGutter.app/FontAwesome6_Brands.ttf
+copying file ./Payload/RiverCityGutter.app/embedded.mobileprovision ... 
+2025-03-21 20:06:09 +0000  12600 bytes for ./Payload/RiverCityGutter.app/embedded.mobileprovision
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/ReactNativeBlobUtilPrivacyInfo.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:09 +0000  753 bytes for ./Payload/RiverCityGutter.app/ReactNativeBlobUtilPrivacyInfo.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/ReactNativeBlobUtilPrivacyInfo.bundle/Info.plist ... 
+2025-03-21 20:06:09 +0000  809 bytes for ./Payload/RiverCityGutter.app/ReactNativeBlobUtilPrivacyInfo.bundle/Info.plist
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient.png ... 
+2025-03-21 20:06:09 +0000  895 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient-rotated.png ... 
+2025-03-21 20:06:09 +0000  3363 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/black-gradient-rotated.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/color-wheel.png ... 
+2025-03-21 20:06:09 +0000  202076 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/react-native-wheel-color-picker/assets/graphics/ui/color-wheel.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@3x.png ... 
+2025-03-21 20:06:09 +0000  761 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@3x.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@2x.png ... 
+2025-03-21 20:06:09 +0000  405 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon@2x.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@2x.png ... 
+2025-03-21 20:06:09 +0000  589 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@2x.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@3x.png ... 
+2025-03-21 20:06:09 +0000  502 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@3x.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon.png ... 
+2025-03-21 20:06:09 +0000  290 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@2x.png ... 
+2025-03-21 20:06:09 +0000  334 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon@2x.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@3x.png ... 
+2025-03-21 20:06:09 +0000  839 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon@3x.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon.png ... 
+2025-03-21 20:06:09 +0000  141 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon.png
+copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon-mask.png ... 
+2025-03-21 20:06:09 +0000  653 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/back-icon-mask.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@2x.png ... 
+2025-03-21 20:06:09 +0000  201 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@2x.png
+copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@3x.png ... 
+2025-03-21 20:06:09 +0000  266 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/close-icon@3x.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon.png ... 
+2025-03-21 20:06:09 +0000  220 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/clear-icon.png
+copying file ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon.png ... 
+2025-03-21 20:06:09 +0000  317 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/@react-navigation/elements/lib/commonjs/assets/search-icon.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/node_modules/react-native-paper/src/assets/back-chevron.png ... 
+2025-03-21 20:06:09 +0000  489 bytes for ./Payload/RiverCityGutter.app/assets/node_modules/react-native-paper/src/assets/back-chevron.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/splashscreen.png ... 
+2025-03-21 20:06:09 +0000  149526 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/splashscreen.png
+copying file ./Payload/RiverCityGutter.app/assets/src/assets/check.png ... 
+2025-03-21 20:06:09 +0000  3015 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/check.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/editing.png ... 
+2025-03-21 20:06:09 +0000  12522 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/editing.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Plus.png ... 
+2025-03-21 20:06:09 +0000  777 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Plus.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Nonotification.png ... 
+2025-03-21 20:06:09 +0000  54704 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Nonotification.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/attach_file2.png ... 
+2025-03-21 20:06:09 +0000  1242 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/attach_file2.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/dark_mode.png ... 
+2025-03-21 20:06:09 +0000  851 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/dark_mode.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/tick.png ... 
+2025-03-21 20:06:09 +0000  658 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/tick.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/detail2.png ... 
+2025-03-21 20:06:09 +0000  2067 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/detail2.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/time.png ... 
+2025-03-21 20:06:09 +0000  2139 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/time.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/setting2.png ... 
+2025-03-21 20:06:09 +0000  3124 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/setting2.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Settings.png ... 
+2025-03-21 20:06:09 +0000  1273 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Settings.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/profilesetting.png ... 
+2025-03-21 20:06:09 +0000  191737 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/profilesetting.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/appointment.png ... 
+2025-03-21 20:06:09 +0000  20794 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/appointment.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/eye-closed.png ... 
+2025-03-21 20:06:09 +0000  2960 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/eye-closed.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/contactimg.png ... 
+2025-03-21 20:06:09 +0000  825 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/contactimg.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/arrow_back.png ... 
+2025-03-21 20:06:09 +0000  407 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/arrow_back.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/cancel.png ... 
+2025-03-21 20:06:09 +0000  2113 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/cancel.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Logout.png ... 
+2025-03-21 20:06:09 +0000  515 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Logout.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/home.png ... 
+2025-03-21 20:06:09 +0000  1438 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/home.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/userIcon4.png ... 
+2025-03-21 20:06:09 +0000  4177 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/userIcon4.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/rightarrow.png ... 
+2025-03-21 20:06:09 +0000  275 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/rightarrow.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/eye-open.png ... 
+2025-03-21 20:06:09 +0000  1212 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/eye-open.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Checksquare.png ... 
+2025-03-21 20:06:09 +0000  1631 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Checksquare.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/contact.png ... 
+2025-03-21 20:06:09 +0000  695 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/contact.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/search.png ... 
+2025-03-21 20:06:09 +0000  1077 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/search.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/menu.png ... 
+2025-03-21 20:06:09 +0000  352 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/menu.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/notifications.png ... 
+2025-03-21 20:06:09 +0000  792 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/notifications.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/uparrow.png ... 
+2025-03-21 20:06:09 +0000  449 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/uparrow.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Description.png ... 
+2025-03-21 20:06:09 +0000  222 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Description.png
+copying file ./Payload/RiverCityGutter.app/assets/src/assets/Activity.png ... 
+2025-03-21 20:06:09 +0000  647 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Activity.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Calendar.png ... 
+2025-03-21 20:06:09 +0000  934 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Calendar.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/boardbox.png ... 
+2025-03-21 20:06:09 +0000  191792 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/boardbox.png
+copying file ./Payload/RiverCityGutter.app/assets/src/assets/trash-2.png ... 
+2025-03-21 20:06:09 +0000  238 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/trash-2.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/icons-zoom-in.png ... 
+2025-03-21 20:06:09 +0000  795 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/icons-zoom-in.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/attach_file.png ... 
+2025-03-21 20:06:09 +0000  1791 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/attach_file.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/detail.png ... 
+2025-03-21 20:06:09 +0000  1493 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/detail.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/eyeoutline.png ... 
+2025-03-21 20:06:09 +0000  826 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/eyeoutline.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/uploadicon.png ... 
+2025-03-21 20:06:09 +0000  1360 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/uploadicon.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/home2.png ... 
+2025-03-21 20:06:09 +0000  2033 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/home2.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/appointment2.png ... 
+2025-03-21 20:06:09 +0000  19244 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/appointment2.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/settingIcon.png ... 
+2025-03-21 20:06:09 +0000  4861 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/settingIcon.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/Notification.png ... 
+2025-03-21 20:06:09 +0000  27722 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/Notification.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/formIcon.png ... 
+2025-03-21 20:06:09 +0000  246 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/formIcon.png
+copying file ./Payload/RiverCityGutter.app/assets/src/assets/setting.png ... 
+2025-03-21 20:06:09 +0000  2483 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/setting.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/downarrow.png ... 
+2025-03-21 20:06:09 +0000  402 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/downarrow.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/assets/src/assets/icons-zoom-out.png ... 
+2025-03-21 20:06:09 +0000  778 bytes for ./Payload/RiverCityGutter.app/assets/src/assets/icons-zoom-out.png
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/Info.plist ... 
+2025-03-21 20:06:09 +0000  1260 bytes for ./Payload/RiverCityGutter.app/Info.plist
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:09 +0000  512 bytes for ./Payload/RiverCityGutter.app/RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/RNCAsyncStorage_resources.bundle/Info.plist ... 
+2025-03-21 20:06:09 +0000  798 bytes for ./Payload/RiverCityGutter.app/RNCAsyncStorage_resources.bundle/Info.plist
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/PkgInfo ... 
+2025-03-21 20:06:09 +0000  8 bytes for ./Payload/RiverCityGutter.app/PkgInfo
+copying file ./Payload/RiverCityGutter.app/MaterialIcons.ttf ... 
+2025-03-21 20:06:09 +0000  356840 bytes for ./Payload/RiverCityGutter.app/MaterialIcons.ttf
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/React-Core_privacy.bundle/PrivacyInfo.xcprivacy ... 
+2025-03-21 20:06:09 +0000  768 bytes for ./Payload/RiverCityGutter.app/React-Core_privacy.bundle/PrivacyInfo.xcprivacy
+2025-03-21 20:06:09 +0000  copying file ./Payload/RiverCityGutter.app/React-Core_privacy.bundle/Info.plist ... 
+2025-03-21 20:06:09 +0000  785 bytes for ./Payload/RiverCityGutter.app/React-Core_privacy.bundle/Info.plist
+2025-03-21 20:06:09 +0000  /usr/bin/ditto exited with 0
+2025-03-21 20:06:09 +0000  Processing step: IDEDistributionAppStoreInformationStep
+2025-03-21 20:06:09 +0000  Skipping step: IDEDistributionAppStoreInformationStep because it said so
+2025-03-21 20:06:09 +0000  Processing step: IDEDistributionGenerateProcessedDistributionItems
+2025-03-21 20:06:09 +0000  IDEDistributionItem init <DVTFilePath:0x60000d638500:'/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app/Frameworks/hermes.framework'>
+2025-03-21 20:06:09 +0000  IDEDistributionItem init <DVTFilePath:0x6000114f4080:'/var/folders/52/my7m_sn525l2tg02rhkmnpy80000gn/T/XcodeDistPipeline.~~~2IzZjb/Root/Payload/RiverCityGutter.app'>
+2025-03-21 20:06:09 +0000  Processing step: IDEDistributionCreateManifestStep
